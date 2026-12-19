@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,city,customer_segment,total_orders,total_spent,average_order_value
+CUST00068,Avi,Sachdeva,Ahmedabad,Vip,19.0,3829480.25,201551.59
+CUST00874,Gautami,Ramaswamy,Kochi,Regular,21.0,3817773.61,181798.74
+CUST00861,Kai,Karan,Kochi,Premium,17.0,3749731.19,220572.42
+CUST00297,Mohammed,Thakur,Ahmedabad,Vip,17.0,3590308.87,211194.64
+CUST00827,Chakradev,Dube,Pune,Regular,18.0,3520120.92,195562.27
+CUST00252,Alexander,Varkey,Kolkata,Regular,17.0,3475978.19,204469.31
+CUST00955,Gagan,Dutta,Ahmedabad,Vip,16.0,3417102.24,213568.89
+CUST00525,Abdul,Muni,Mumbai,Premium,17.0,3380652.76,198861.93
+CUST00393,Ekaraj,Sahni,Bangalore,Premium,16.0,3332733.8,208295.86
+CUST00677,Jatin,Sarma,Bangalore,Vip,15.0,3295542.82,219702.85

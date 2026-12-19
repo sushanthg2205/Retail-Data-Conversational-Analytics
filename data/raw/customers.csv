@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,email,phone,city,state,country,postal_code,customer_segment,registration_date,created_at
+CUST00001,Isaac,Bakshi,customer00001@example.com,3321819600,Bangalore,Mizoram,India,838637,Regular,2026-06-21,2026-12-19T12:37:37.046703
+CUST00002,Arunima,Ahuja,customer00002@example.com,6542351161,Delhi,Himachal Pradesh,India,781618,Regular,2025-03-18,2026-12-19T12:37:37.046703
+CUST00003,Janaki,Handa,customer00003@example.com,0341316475,Mumbai,Gujarat,India,192832,Regular,2025-12-06,2026-12-19T12:37:37.046703
+CUST00004,Ladli,Madan,customer00004@example.com,5030564139,Bangalore,Madhya Pradesh,India,242388,VIP,2025-01-30,2026-12-19T12:37:37.046703
+CUST00005,Priya,Rastogi,customer00005@example.com,3287101226,Jaipur,Madhya Pradesh,India,848018,Regular,2025-02-05,2026-12-19T12:37:37.046703
+CUST00006,Harini,Choudhury,customer00006@example.com,6270482814,Kochi,Chhattisgarh,India,288095,Premium,2026-01-16,2026-12-19T12:37:37.046703
+CUST00007,Anirudh,Choudhury,customer00007@example.com,4303911718,Hyderabad,Nagaland,India,489638,Regular,2024-10-26,2026-12-19T12:37:37.046703
+CUST00008,Devika,Rastogi,customer00008@example.com,7871331509,Bangalore,Haryana,India,103105,Regular,2024-04-07,2026-12-19T12:37:37.046703
+CUST00009,Yoshita,Khanna,customer00009@example.com,7382997376,Mumbai,Sikkim,India,566701,VIP,2024-03-22,2026-12-19T12:37:37.046703
+CUST00010,Neha,Nori,customer00010@example.com,3338726247,Kochi,Uttar Pradesh,India,080132,Regular,2025-09-10,2026-12-19T12:37:37.046703
+CUST00011,Vedika,Srivastava,customer00011@example.com,6026064746,Jaipur,Gujarat,India,309805,Regular,2024-03-16,2026-12-19T12:37:37.046703
+CUST00012,Chandresh,Sood,customer00012@example.com,0812191361,Jaipur,Punjab,India,916998,Premium,2025-04-23,2026-12-19T12:37:37.046703
+CUST00013,Advika,Jayaraman,customer00013@example.com,3462475107,Mumbai,Assam,India,842513,Premium,2025-07-15,2026-12-19T12:37:37.046703
+CUST00014,Bhavani,Dugar,customer00014@example.com,8498084124,Kochi,Chhattisgarh,India,493534,Premium,2026-02-11,2026-12-19T12:37:37.046703
+CUST00015,Vrinda,Krishnamurthy,customer00015@example.com,1640052427,Hyderabad,Andhra Pradesh,India,128059,Regular,2026-04-25,2026-12-19T12:37:37.046703
+CUST00016,Manbir,Sani,customer00016@example.com,0450533158,Kolkata,Haryana,India,260256,Premium,2026-10-24,2026-12-19T12:37:37.046703
+CUST00017,Yuvraj,Loke,customer00017@example.com,1607337543,Delhi,Madhya Pradesh,India,414586,Regular,2026-11-08,2026-12-19T12:37:37.046703
+CUST00018,Garima,Bala,customer00018@example.com,4294019655,Mumbai,Bihar,India,934060,Premium,2026-03-05,2026-12-19T12:37:37.046703
+CUST00019,Ronith,Patla,customer00019@example.com,1595148465,Bangalore,Chhattisgarh,India,662994,Regular,2025-09-09,2026-12-19T12:37:37.046703
+CUST00020,Aadi,Modi,customer00020@example.com,3699577738,Kolkata,Jharkhand,India,134332,Regular,2024-01-25,2026-12-19T12:37:37.046703
+CUST00021,Chakradhar,Konda,customer00021@example.com,9176936763,Pune,Tripura,India,328708,Premium,2025-01-09,2026-12-19T12:37:37.046703
+CUST00022,Jairaj,Shan,customer00022@example.com,7889579868,Kochi,Manipur,India,348734,Premium,2025-11-01,2026-12-19T12:37:37.046703
+CUST00023,Faras,Mangal,customer00023@example.com,4558122362,Hyderabad,Maharashtra,India,876036,VIP,2025-08-15,2026-12-19T12:37:37.046703
+CUST00024,Anmol,Rai,customer00024@example.com,0546688937,Ahmedabad,Meghalaya,India,656272,VIP,2026-08-11,2026-12-19T12:37:37.046703
+CUST00025,Avi,Ramesh,customer00025@example.com,1627204653,Bangalore,Tripura,India,464170,Premium,2026-04-04,2026-12-19T12:37:37.046703
+CUST00026,Charles,Palla,customer00026@example.com,1003309232,Bangalore,Gujarat,India,452991,VIP,2024-08-29,2026-12-19T12:37:37.046703
+CUST00027,Deepa,Chokshi,customer00027@example.com,4966319314,Delhi,Uttar Pradesh,India,586518,VIP,2026-09-19,2026-12-19T12:37:37.046703
+CUST00028,Harita,Arora,customer00028@example.com,7165726284,Kochi,Manipur,India,945314,Premium,2025-11-18,2026-12-19T12:37:37.046703
+CUST00029,Yagnesh,Shetty,customer00029@example.com,5075273545,Kochi,Nagaland,India,831367,Regular,2026-04-29,2026-12-19T12:37:37.046703
+CUST00030,Wridesh,Soni,customer00030@example.com,7014363495,Bangalore,Kerala,India,855744,Regular,2025-01-12,2026-12-19T12:37:37.046703
+CUST00031,Vihaan,Dara,customer00031@example.com,5182337498,Mumbai,Uttarakhand,India,435240,Premium,2026-03-27,2026-12-19T12:37:37.046703
+CUST00032,Jonathan,Mahal,customer00032@example.com,0842710947,Bangalore,Goa,India,471167,Regular,2024-04-12,2026-12-19T12:37:37.046703
+CUST00033,Chatresh,Doshi,customer00033@example.com,9413186999,Bangalore,Manipur,India,496499,Premium,2024-03-21,2026-12-19T12:37:37.046703
+CUST00034,Hardik,Johal,customer00034@example.com,4123281206,Delhi,Jharkhand,India,344713,Premium,2025-02-01,2026-12-19T12:37:37.046703
+CUST00035,Rudra,Sandal,customer00035@example.com,8324210249,Pune,Bihar,India,464887,Regular,2025-10-29,2026-12-19T12:37:37.046703
+CUST00036,Faris,Baral,customer00036@example.com,5940139904,Pune,Meghalaya,India,429671,Premium,2025-12-18,2026-12-19T12:37:37.046703
+CUST00037,Ijaya,Rege,customer00037@example.com,5125674680,Mumbai,Himachal Pradesh,India,168087,VIP,2025-09-20,2026-12-19T12:37:37.046703
+CUST00038,Chatura,Guha,customer00038@example.com,9770348247,Delhi,Rajasthan,India,248086,VIP,2024-05-11,2026-12-19T12:37:37.046703
+CUST00039,Umang,Comar,customer00039@example.com,1274846773,Bangalore,Madhya Pradesh,India,982146,VIP,2025-05-29,2026-12-19T12:37:37.046703
+CUST00040,Yashica,Loke,customer00040@example.com,4499727875,Chennai,Madhya Pradesh,India,533963,VIP,2025-09-17,2026-12-19T12:37:37.046703
+CUST00041,Caleb,Nadkarni,customer00041@example.com,6627028951,Mumbai,Manipur,India,262174,Regular,2025-05-27,2026-12-19T12:37:37.046703
+CUST00042,Mitali,Buch,customer00042@example.com,8657809134,Ahmedabad,Bihar,India,724005,Premium,2024-03-15,2026-12-19T12:37:37.046703
+CUST00043,Chaaya,Parmer,customer00043@example.com,6238692221,Delhi,Sikkim,India,792374,VIP,2025-12-01,2026-12-19T12:37:37.046703
+CUST00044,Aadhya,Andra,customer00044@example.com,4821759464,Jaipur,Madhya Pradesh,India,136959,Regular,2025-03-22,2026-12-19T12:37:37.046703
+CUST00045,Chakrika,Bains,customer00045@example.com,4090974395,Pune,Himachal Pradesh,India,104709,Regular,2025-07-07,2026-12-19T12:37:37.046703
+CUST00046,Karan,Chana,customer00046@example.com,5623285884,Mumbai,Uttar Pradesh,India,517123,Regular,2026-11-03,2026-12-19T12:37:37.046703
+CUST00047,Mekhala,Pau,customer00047@example.com,6048175496,Pune,Meghalaya,India,985931,Premium,2026-09-01,2026-12-19T12:37:37.046703
+CUST00048,Ucchal,Mittal,customer00048@example.com,1200471138,Delhi,Kerala,India,926179,Regular,2025-09-12,2026-12-19T12:37:37.046703
+CUST00049,Ati,Bali,customer00049@example.com,3773515850,Mumbai,Bihar,India,139005,VIP,2024-12-31,2026-12-19T12:37:37.046703
+CUST00050,Jeremiah,Jha,customer00050@example.com,8393352904,Pune,Himachal Pradesh,India,102053,Regular,2026-06-20,2026-12-19T12:37:37.046703
+CUST00051,Ekiya,Babu,customer00051@example.com,4026811775,Ahmedabad,Manipur,India,908470,Premium,2024-03-22,2026-12-19T12:37:37.046703
+CUST00052,Varenya,Ratti,customer00052@example.com,1771159212,Ahmedabad,Nagaland,India,698478,Regular,2026-07-16,2026-12-19T12:37:37.046703
+CUST00053,Qushi,Chaudhary,customer00053@example.com,8367365766,Delhi,Karnataka,India,527111,Regular,2024-05-11,2026-12-19T12:37:37.046703
+CUST00054,Rachana,Char,customer00054@example.com,2809885165,Mumbai,Punjab,India,519832,VIP,2026-10-04,2026-12-19T12:37:37.046703
+CUST00055,Vasatika,Kapur,customer00055@example.com,5851493689,Jaipur,Punjab,India,024455,VIP,2023-12-28,2026-12-19T12:37:37.046703
+CUST00056,Pratyush,Dhar,customer00056@example.com,1201836675,Delhi,Telangana,India,991022,VIP,2026-08-04,2026-12-19T12:37:37.046703
+CUST00057,Chandran,Bumb,customer00057@example.com,7679764381,Kochi,Jharkhand,India,840369,Premium,2024-03-13,2026-12-19T12:37:37.046703
+CUST00058,Abhimanyu,Jayaraman,customer00058@example.com,3244510762,Kochi,Tamil Nadu,India,885160,Premium,2025-10-26,2026-12-19T12:37:37.046703
+CUST00059,Anirudh,Sharaf,customer00059@example.com,5969664160,Pune,Manipur,India,161369,Regular,2025-09-01,2026-12-19T12:37:37.046703
+CUST00060,Farhan,Randhawa,customer00060@example.com,5352181883,Chennai,Haryana,India,243292,VIP,2026-10-02,2026-12-19T12:37:37.046703
+CUST00061,Faqid,Goel,customer00061@example.com,7997995527,Ahmedabad,Rajasthan,India,490581,Regular,2025-04-14,2026-12-19T12:37:37.046703
+CUST00062,Triya,Seth,customer00062@example.com,0541199867,Hyderabad,Manipur,India,597820,Regular,2025-11-17,2026-12-19T12:37:37.046703
+CUST00063,Harshil,Oza,customer00063@example.com,8203778892,Chennai,Madhya Pradesh,India,590515,VIP,2024-05-13,2026-12-19T12:37:37.046703
+CUST00064,Libni,Mander,customer00064@example.com,9251925462,Chennai,Nagaland,India,528168,VIP,2025-07-03,2026-12-19T12:37:37.046703
+CUST00065,Andrew,Patil,customer00065@example.com,2357332214,Kolkata,Uttarakhand,India,592962,VIP,2024-08-27,2026-12-19T12:37:37.046703
+CUST00066,Pratyush,Gandhi,customer00066@example.com,0653794738,Bangalore,Uttarakhand,India,597746,Premium,2026-02-07,2026-12-19T12:37:37.046703
+CUST00067,Omya,Edwin,customer00067@example.com,9240758181,Kolkata,Himachal Pradesh,India,826137,VIP,2025-06-14,2026-12-19T12:37:37.046703
+CUST00068,Avi,Sachdeva,customer00068@example.com,6853615305,Ahmedabad,Chhattisgarh,India,472779,VIP,2023-12-27,2026-12-19T12:37:37.046703
+CUST00069,Fariq,Bahl,customer00069@example.com,3289861434,Delhi,Maharashtra,India,117980,VIP,2026-08-26,2026-12-19T12:37:37.046703
+CUST00070,Yutika,Khurana,customer00070@example.com,4609539621,Hyderabad,Mizoram,India,670654,VIP,2024-01-13,2026-12-19T12:37:37.046703
+CUST00071,Ishanvi,Bir,customer00071@example.com,3195205852,Bangalore,Uttar Pradesh,India,170430,VIP,2024-10-23,2026-12-19T12:37:37.046703
+CUST00072,Benjamin,Mutti,customer00072@example.com,8687403450,Jaipur,Uttar Pradesh,India,667652,Premium,2026-01-27,2026-12-19T12:37:37.046703
+CUST00073,Widisha,Pillai,customer00073@example.com,1616928451,Pune,Jharkhand,India,962757,Regular,2024-02-22,2026-12-19T12:37:37.046703
+CUST00074,Ira,Saran,customer00074@example.com,0165820297,Delhi,Haryana,India,569092,Premium,2026-11-07,2026-12-19T12:37:37.046703
+CUST00075,Shivani,Prabhakar,customer00075@example.com,7192856543,Chennai,Meghalaya,India,814473,Premium,2026-07-26,2026-12-19T12:37:37.046703
+CUST00076,Bhavika,Swaminathan,customer00076@example.com,1217271551,Hyderabad,Jharkhand,India,258313,VIP,2024-07-21,2026-12-19T12:37:37.046703
+CUST00077,Warjas,Tak,customer00077@example.com,5895782911,Delhi,Mizoram,India,691251,VIP,2025-11-17,2026-12-19T12:37:37.046703
+CUST00078,Unnati,Varughese,customer00078@example.com,2892268018,Chennai,Goa,India,358414,VIP,2024-10-18,2026-12-19T12:37:37.046703
+CUST00079,Anvi,Dass,customer00079@example.com,9818299229,Bangalore,Arunachal Pradesh,India,109439,VIP,2025-09-26,2026-12-19T12:37:37.046703
+CUST00080,Azaan,Tank,customer00080@example.com,4736471027,Delhi,Gujarat,India,925556,VIP,2024-07-09,2026-12-19T12:37:37.046703
+CUST00081,Kamala,Varma,customer00081@example.com,5371473210,Jaipur,Maharashtra,India,259532,VIP,2026-01-31,2026-12-19T12:37:37.046703
+CUST00082,Yutika,Sibal,customer00082@example.com,4701687339,Mumbai,Jharkhand,India,974801,Regular,2025-10-18,2026-12-19T12:37:37.046703
+CUST00083,Krish,Lalla,customer00083@example.com,6506098358,Pune,Mizoram,India,849912,Regular,2024-05-17,2026-12-19T12:37:37.046703
+CUST00084,Meera,Prakash,customer00084@example.com,8523986800,Jaipur,Uttar Pradesh,India,872982,VIP,2025-05-11,2026-12-19T12:37:37.046703
+CUST00085,Eiravati,Gaba,customer00085@example.com,9495888794,Hyderabad,Karnataka,India,694097,VIP,2025-02-03,2026-12-19T12:37:37.046703
+CUST00086,Vedant,Behl,customer00086@example.com,2896230913,Pune,Maharashtra,India,636897,Premium,2024-03-24,2026-12-19T12:37:37.046703
+CUST00087,Lakshit,Venkataraman,customer00087@example.com,8578652785,Hyderabad,Punjab,India,334843,Regular,2025-03-25,2026-12-19T12:37:37.046703
+CUST00088,Bhavya,Johal,customer00088@example.com,5758441986,Pune,Jharkhand,India,415747,Premium,2024-11-15,2026-12-19T12:37:37.046703
+CUST00089,Saksham,Yohannan,customer00089@example.com,8421993308,Mumbai,Bihar,India,571208,Regular,2024-08-20,2026-12-19T12:37:37.046703
+CUST00090,Niharika,Soni,customer00090@example.com,3454019380,Mumbai,Arunachal Pradesh,India,724004,VIP,2026-05-19,2026-12-19T12:37:37.046703
+CUST00091,Hredhaan,Nayak,customer00091@example.com,7887287431,Bangalore,Rajasthan,India,205493,Regular,2024-09-16,2026-12-19T12:37:37.046703
+CUST00092,Nidra,Sane,customer00092@example.com,1612275304,Ahmedabad,Tripura,India,549904,Regular,2026-09-29,2026-12-19T12:37:37.046703
+CUST00093,Jagvi,Keer,customer00093@example.com,1742684145,Jaipur,Chhattisgarh,India,279568,Regular,2025-12-19,2026-12-19T12:37:37.046703
+CUST00094,Tejas,Kota,customer00094@example.com,8785191088,Chennai,Chhattisgarh,India,587139,VIP,2026-01-16,2026-12-19T12:37:37.046703
+CUST00095,Gavin,Uppal,customer00095@example.com,0728679087,Ahmedabad,Himachal Pradesh,India,391065,VIP,2024-03-27,2026-12-19T12:37:37.046703
+CUST00096,Darpan,Biswas,customer00096@example.com,0462265676,Chennai,Chhattisgarh,India,128682,Premium,2024-11-28,2026-12-19T12:37:37.046703
+CUST00097,Aarush,Bajaj,customer00097@example.com,7868633752,Jaipur,Arunachal Pradesh,India,903311,VIP,2026-06-28,2026-12-19T12:37:37.046703
+CUST00098,Bahadurjit,Sekhon,customer00098@example.com,3067383028,Kolkata,Karnataka,India,342836,Regular,2025-03-29,2026-12-19T12:37:37.046703
+CUST00099,Anvi,Bhat,customer00099@example.com,6870568566,Jaipur,Goa,India,334270,VIP,2026-05-10,2026-12-19T12:37:37.046703
+CUST00100,Nitara,Saha,customer00100@example.com,6343517518,Mumbai,Madhya Pradesh,India,139837,VIP,2024-11-07,2026-12-19T12:37:37.046703
+CUST00101,Gaurangi,Mitter,customer00101@example.com,3317393638,Delhi,Manipur,India,445877,Premium,2024-05-20,2026-12-19T12:37:37.046703
+CUST00102,Upasna,Nagarajan,customer00102@example.com,5560932048,Pune,Jharkhand,India,353693,Premium,2026-02-01,2026-12-19T12:37:37.046703
+CUST00103,Geetika,Kurian,customer00103@example.com,7725228728,Jaipur,Uttarakhand,India,006231,Premium,2024-08-09,2026-12-19T12:37:37.046703
+CUST00104,Aditya,Kamdar,customer00104@example.com,5099770088,Bangalore,Mizoram,India,840862,Regular,2024-06-02,2026-12-19T12:37:37.046703
+CUST00105,Gopal,Viswanathan,customer00105@example.com,3398454615,Mumbai,Haryana,India,410166,Regular,2025-07-26,2026-12-19T12:37:37.046703
+CUST00106,Vamakshi,Bhalla,customer00106@example.com,2176591803,Pune,Himachal Pradesh,India,148902,Regular,2025-04-20,2026-12-19T12:37:37.046703
+CUST00107,Amol,Johal,customer00107@example.com,6142939685,Kochi,Mizoram,India,016315,VIP,2026-07-16,2026-12-19T12:37:37.046703
+CUST00108,Mekhala,Narain,customer00108@example.com,4773586629,Mumbai,Jharkhand,India,114262,VIP,2025-08-15,2026-12-19T12:37:37.046703
+CUST00109,Edhitha,Patel,customer00109@example.com,1047541212,Mumbai,Nagaland,India,101581,Regular,2026-07-03,2026-12-19T12:37:37.046703
+CUST00110,Ekta,Rajan,customer00110@example.com,4661839826,Bangalore,Jharkhand,India,721264,VIP,2025-10-03,2026-12-19T12:37:37.046703
+CUST00111,Chandani,Sule,customer00111@example.com,5437993712,Hyderabad,Karnataka,India,575692,Regular,2025-03-29,2026-12-19T12:37:37.046703
+CUST00112,Ekani,Iyer,customer00112@example.com,5265479356,Bangalore,Bihar,India,982807,Regular,2024-11-08,2026-12-19T12:37:37.046703
+CUST00113,Raksha,Manne,customer00113@example.com,6724342661,Pune,Odisha,India,886805,Regular,2026-04-01,2026-12-19T12:37:37.046703
+CUST00114,Frederick,Chopra,customer00114@example.com,5290965610,Jaipur,Mizoram,India,756798,Regular,2024-08-09,2026-12-19T12:37:37.046703
+CUST00115,Hemani,Bakshi,customer00115@example.com,1461125457,Delhi,Kerala,India,177514,VIP,2024-02-26,2026-12-19T12:37:37.046703
+CUST00116,Ishwar,Bajaj,customer00116@example.com,1238282586,Ahmedabad,Rajasthan,India,266093,Regular,2025-11-16,2026-12-19T12:37:37.046703
+CUST00117,Pushti,Ramachandran,customer00117@example.com,3341918255,Jaipur,Himachal Pradesh,India,859696,Regular,2026-06-17,2026-12-19T12:37:37.046703
+CUST00118,Ishaan,Pall,customer00118@example.com,7924991251,Kochi,Goa,India,286692,VIP,2026-05-29,2026-12-19T12:37:37.046703
+CUST00119,Leela,Sampath,customer00119@example.com,7828274225,Ahmedabad,West Bengal,India,072368,Regular,2026-02-11,2026-12-19T12:37:37.046703
+CUST00120,Warda,Rege,customer00120@example.com,6772190340,Ahmedabad,Jharkhand,India,797881,Premium,2026-05-26,2026-12-19T12:37:37.046703
+CUST00121,Ishaan,Loyal,customer00121@example.com,8078361340,Mumbai,West Bengal,India,713395,Regular,2026-07-24,2026-12-19T12:37:37.046703
+CUST00122,Priya,Gandhi,customer00122@example.com,3309584982,Bangalore,Odisha,India,812604,VIP,2026-10-02,2026-12-19T12:37:37.046703
+CUST00123,Jonathan,Deo,customer00123@example.com,2536729466,Kolkata,Madhya Pradesh,India,577590,Premium,2024-05-11,2026-12-19T12:37:37.046703
+CUST00124,Tara,Parmar,customer00124@example.com,8636374545,Kolkata,Odisha,India,500170,Premium,2024-06-28,2026-12-19T12:37:37.046703
+CUST00125,Nakul,Sastry,customer00125@example.com,0632424154,Ahmedabad,Arunachal Pradesh,India,436110,VIP,2024-11-14,2026-12-19T12:37:37.046703
+CUST00126,Vansha,Brahmbhatt,customer00126@example.com,9387005162,Hyderabad,Madhya Pradesh,India,115542,VIP,2025-08-04,2026-12-19T12:37:37.046703
+CUST00127,Kiaan,Dhar,customer00127@example.com,8909275326,Bangalore,Assam,India,219656,Regular,2025-04-20,2026-12-19T12:37:37.046703
+CUST00128,Logan,Kota,customer00128@example.com,1389994043,Kolkata,Gujarat,India,403761,VIP,2024-12-27,2026-12-19T12:37:37.046703
+CUST00129,Xalak,Bobal,customer00129@example.com,5526965827,Pune,Assam,India,430068,Regular,2025-03-08,2026-12-19T12:37:37.046703
+CUST00130,Yachana,Sagar,customer00130@example.com,6188924141,Mumbai,Nagaland,India,691463,Regular,2024-03-17,2026-12-19T12:37:37.046703
+CUST00131,Yash,Chadha,customer00131@example.com,1799042102,Mumbai,Kerala,India,252410,VIP,2025-05-22,2026-12-19T12:37:37.046703
+CUST00132,Pushti,Magar,customer00132@example.com,4917785079,Ahmedabad,Himachal Pradesh,India,913800,Regular,2024-01-07,2026-12-19T12:37:37.046703
+CUST00133,Yash,Batra,customer00133@example.com,5622086353,Kolkata,Uttarakhand,India,951802,Regular,2024-11-29,2026-12-19T12:37:37.046703
+CUST00134,Zaitra,Batra,customer00134@example.com,1744518705,Delhi,Uttar Pradesh,India,937597,Premium,2024-10-17,2026-12-19T12:37:37.046703
+CUST00135,Yatan,Dora,customer00135@example.com,6038505064,Mumbai,Haryana,India,702410,Regular,2024-12-12,2026-12-19T12:37:37.046703
+CUST00136,Zinal,Sachar,customer00136@example.com,7191826199,Ahmedabad,Haryana,India,456557,VIP,2025-02-13,2026-12-19T12:37:37.046703
+CUST00137,Vivaan,Borde,customer00137@example.com,2912127756,Bangalore,Tripura,India,747411,Regular,2024-08-19,2026-12-19T12:37:37.046703
+CUST00138,Daksha,Baria,customer00138@example.com,5213568044,Jaipur,West Bengal,India,883171,Regular,2024-07-23,2026-12-19T12:37:37.046703
+CUST00139,Jairaj,Arora,customer00139@example.com,3236519941,Bangalore,Rajasthan,India,215107,Regular,2024-03-06,2026-12-19T12:37:37.046703
+CUST00140,Om,Sant,customer00140@example.com,7066253244,Chennai,Punjab,India,476870,Premium,2024-05-03,2026-12-19T12:37:37.046703
+CUST00141,Ati,Rajagopal,customer00141@example.com,6383806578,Ahmedabad,Mizoram,India,642059,Premium,2024-11-23,2026-12-19T12:37:37.046703
+CUST00142,Ayushman,Mand,customer00142@example.com,7859321334,Mumbai,Odisha,India,522395,Premium,2025-06-28,2026-12-19T12:37:37.046703
+CUST00143,Ayaan,Pandey,customer00143@example.com,9378427010,Hyderabad,Andhra Pradesh,India,059325,Regular,2024-09-19,2026-12-19T12:37:37.046703
+CUST00144,Ekiya,Bhargava,customer00144@example.com,2921851569,Kolkata,Karnataka,India,267528,Regular,2026-07-29,2026-12-19T12:37:37.046703
+CUST00145,Ishanvi,Kapoor,customer00145@example.com,6442209690,Kolkata,Uttar Pradesh,India,917251,Premium,2024-12-22,2026-12-19T12:37:37.046703
+CUST00146,Idika,Nagarajan,customer00146@example.com,1570433154,Ahmedabad,Madhya Pradesh,India,626765,Premium,2026-04-15,2026-12-19T12:37:37.046703
+CUST00147,Keya,Chaudhuri,customer00147@example.com,9327104054,Kolkata,Goa,India,218159,VIP,2026-07-29,2026-12-19T12:37:37.046703
+CUST00148,Vasudha,Balasubramanian,customer00148@example.com,2962015336,Jaipur,Sikkim,India,431069,VIP,2026-04-20,2026-12-19T12:37:37.046703
+CUST00149,Vritti,Dube,customer00149@example.com,5061497310,Ahmedabad,Assam,India,146774,Regular,2024-05-08,2026-12-19T12:37:37.046703
+CUST00150,Lila,Goyal,customer00150@example.com,6527047743,Mumbai,Chhattisgarh,India,158693,Premium,2026-04-26,2026-12-19T12:37:37.046703
+CUST00151,Darsh,Ram,customer00151@example.com,8793741608,Mumbai,Sikkim,India,172233,Regular,2024-07-02,2026-12-19T12:37:37.046703
+CUST00152,Brijesh,Sampath,customer00152@example.com,6329451168,Kochi,West Bengal,India,870998,VIP,2025-09-30,2026-12-19T12:37:37.046703
+CUST00153,Isaiah,Sachdeva,customer00153@example.com,2999119148,Jaipur,Madhya Pradesh,India,997024,Regular,2025-09-04,2026-12-19T12:37:37.046703
+CUST00154,Maanas,Ratti,customer00154@example.com,6530745054,Pune,West Bengal,India,324754,Regular,2025-09-26,2026-12-19T12:37:37.046703
+CUST00155,Gaurav,Guha,customer00155@example.com,3678508214,Hyderabad,Tripura,India,233030,VIP,2025-11-27,2026-12-19T12:37:37.046703
+CUST00156,Chandresh,Patel,customer00156@example.com,4578610357,Ahmedabad,West Bengal,India,985524,VIP,2024-05-07,2026-12-19T12:37:37.046703
+CUST00157,Bhavani,Bala,customer00157@example.com,0293333468,Jaipur,Chhattisgarh,India,903494,Regular,2026-09-12,2026-12-19T12:37:37.046703
+CUST00158,Anvi,Sampath,customer00158@example.com,5743748969,Hyderabad,Sikkim,India,899441,VIP,2026-01-05,2026-12-19T12:37:37.046703
+CUST00159,Devansh,Nayar,customer00159@example.com,5444328309,Bangalore,Telangana,India,744666,Regular,2024-02-11,2026-12-19T12:37:37.046703
+CUST00160,Ranveer,Oza,customer00160@example.com,8758428241,Bangalore,Telangana,India,513534,VIP,2025-10-02,2026-12-19T12:37:37.046703
+CUST00161,Garima,Prabhu,customer00161@example.com,9471709991,Bangalore,Bihar,India,846022,VIP,2024-10-25,2026-12-19T12:37:37.046703
+CUST00162,Hema,Rout,customer00162@example.com,2521752500,Mumbai,Tripura,India,927129,Premium,2025-10-22,2026-12-19T12:37:37.046703
+CUST00163,Pushti,Raval,customer00163@example.com,7600835058,Bangalore,Rajasthan,India,354216,VIP,2026-02-07,2026-12-19T12:37:37.046703
+CUST00164,Damini,Ganesh,customer00164@example.com,0447898562,Mumbai,Tripura,India,260332,VIP,2024-11-11,2026-12-19T12:37:37.046703
+CUST00165,Anthony,Thaman,customer00165@example.com,1506489090,Kochi,Tamil Nadu,India,676184,Regular,2025-12-24,2026-12-19T12:37:37.046703
+CUST00166,Michael,Jha,customer00166@example.com,4618499261,Kochi,Jharkhand,India,173934,Regular,2026-03-10,2026-12-19T12:37:37.046703
+CUST00167,Saksham,Parmar,customer00167@example.com,4208737530,Kolkata,Uttarakhand,India,218114,VIP,2026-09-14,2026-12-19T12:37:37.046703
+CUST00168,Vihaan,Shan,customer00168@example.com,4701204556,Kochi,Andhra Pradesh,India,255794,VIP,2024-05-11,2026-12-19T12:37:37.046703
+CUST00169,Kashish,Oommen,customer00169@example.com,1667467621,Jaipur,Bihar,India,979729,Premium,2025-07-30,2026-12-19T12:37:37.046703
+CUST00170,Jagrati,Balakrishnan,customer00170@example.com,7716701450,Delhi,Haryana,India,889163,Regular,2026-01-05,2026-12-19T12:37:37.046703
+CUST00171,Hiral,Rajan,customer00171@example.com,8900287721,Pune,Karnataka,India,083866,Regular,2024-12-18,2026-12-19T12:37:37.046703
+CUST00172,Farhan,Sharaf,customer00172@example.com,9717751701,Delhi,Nagaland,India,199488,Premium,2024-11-04,2026-12-19T12:37:37.046703
+CUST00173,Tanmayi,Om,customer00173@example.com,0375899757,Chennai,Andhra Pradesh,India,548851,VIP,2024-02-28,2026-12-19T12:37:37.046703
+CUST00174,Nitesh,Tailor,customer00174@example.com,6149331637,Delhi,Tripura,India,091779,Premium,2026-02-09,2026-12-19T12:37:37.046703
+CUST00175,Krish,Tara,customer00175@example.com,8086978292,Pune,Sikkim,India,866934,Regular,2025-08-28,2026-12-19T12:37:37.046703
+CUST00176,Hemal,Menon,customer00176@example.com,2269848583,Hyderabad,Tamil Nadu,India,522885,Premium,2024-06-15,2026-12-19T12:37:37.046703
+CUST00177,Indira,Srinivasan,customer00177@example.com,8460810620,Kochi,Tripura,India,442043,VIP,2026-04-07,2026-12-19T12:37:37.062689
+CUST00178,Bachittar,Parmer,customer00178@example.com,1983863840,Bangalore,Uttar Pradesh,India,800439,Regular,2025-11-06,2026-12-19T12:37:37.062689
+CUST00179,Umang,Pillai,customer00179@example.com,3472122816,Jaipur,Nagaland,India,229405,Regular,2025-12-12,2026-12-19T12:37:37.062689
+CUST00180,Mohammed,Baral,customer00180@example.com,5909479851,Jaipur,Goa,India,826886,Premium,2024-05-09,2026-12-19T12:37:37.062689
+CUST00181,Ikshita,Kant,customer00181@example.com,5554398780,Chennai,Haryana,India,056164,Premium,2026-04-06,2026-12-19T12:37:37.062689
+CUST00182,Barkha,Bakshi,customer00182@example.com,8877043581,Bangalore,Nagaland,India,133613,Regular,2026-04-02,2026-12-19T12:37:37.062689
+CUST00183,Radhika,Bora,customer00183@example.com,0750110248,Pune,Himachal Pradesh,India,676650,Premium,2025-08-15,2026-12-19T12:37:37.062689
+CUST00184,Jagat,Warrior,customer00184@example.com,9190158144,Chennai,Tripura,India,660728,Premium,2024-11-24,2026-12-19T12:37:37.062689
+CUST00185,Laban,Raman,customer00185@example.com,2450882100,Jaipur,Nagaland,India,435368,VIP,2024-07-27,2026-12-19T12:37:37.062689
+CUST00186,Naveen,Gour,customer00186@example.com,9431290878,Delhi,Himachal Pradesh,India,397552,VIP,2026-10-26,2026-12-19T12:37:37.062689
+CUST00187,Wahab,Chaudhry,customer00187@example.com,9135775949,Jaipur,Kerala,India,620533,Regular,2026-09-09,2026-12-19T12:37:37.062689
+CUST00188,Rajata,Malhotra,customer00188@example.com,2577754781,Jaipur,Uttarakhand,India,283411,Premium,2024-01-16,2026-12-19T12:37:37.062689
+CUST00189,Yashica,Balasubramanian,customer00189@example.com,9308488725,Bangalore,Telangana,India,278816,Regular,2025-07-06,2026-12-19T12:37:37.062689
+CUST00190,Yadavi,Anne,customer00190@example.com,9282722992,Delhi,Haryana,India,314530,Regular,2026-10-22,2026-12-19T12:37:37.062689
+CUST00191,Samuel,Vasa,customer00191@example.com,6770051844,Bangalore,Goa,India,659184,VIP,2025-07-25,2026-12-19T12:37:37.062689
+CUST00192,Udant,Varty,customer00192@example.com,5577908272,Jaipur,Rajasthan,India,322259,Regular,2024-06-19,2026-12-19T12:37:37.062689
+CUST00193,Victor,Sachdeva,customer00193@example.com,1777392603,Delhi,Odisha,India,280920,Premium,2024-09-02,2026-12-19T12:37:37.062689
+CUST00194,Aarna,Gole,customer00194@example.com,9904137977,Kochi,Punjab,India,929842,Regular,2026-11-18,2026-12-19T12:37:37.062689
+CUST00195,Hema,Setty,customer00195@example.com,3662103886,Pune,Goa,India,990881,Regular,2024-05-11,2026-12-19T12:37:37.062689
+CUST00196,Vasatika,De,customer00196@example.com,6865086376,Delhi,Bihar,India,247314,VIP,2026-07-05,2026-12-19T12:37:37.062689
+CUST00197,Nilima,Kurian,customer00197@example.com,0098180635,Ahmedabad,Chhattisgarh,India,944869,Premium,2025-07-09,2026-12-19T12:37:37.062689
+CUST00198,Anya,Ranganathan,customer00198@example.com,6887258874,Hyderabad,Tripura,India,213721,Regular,2024-11-16,2026-12-19T12:37:37.062689
+CUST00199,Yashoda,Rattan,customer00199@example.com,8902601279,Kolkata,Himachal Pradesh,India,519066,Premium,2026-07-29,2026-12-19T12:37:37.062689
+CUST00200,Bhavini,Bhandari,customer00200@example.com,7703843098,Hyderabad,Goa,India,530214,Regular,2025-08-30,2026-12-19T12:37:37.062689
+CUST00201,Ira,Rana,customer00201@example.com,9380118489,Pune,Haryana,India,769042,Regular,2025-09-11,2026-12-19T12:37:37.062689
+CUST00202,Yashawini,Chhabra,customer00202@example.com,8451848947,Delhi,Tripura,India,577907,Regular,2024-06-16,2026-12-19T12:37:37.062689
+CUST00203,Aarna,Bir,customer00203@example.com,3356588043,Ahmedabad,Sikkim,India,182755,VIP,2024-11-22,2026-12-19T12:37:37.062689
+CUST00204,Amruta,Goswami,customer00204@example.com,7333433339,Kolkata,Bihar,India,790807,VIP,2025-07-17,2026-12-19T12:37:37.062689
+CUST00205,Divya,Tailor,customer00205@example.com,7284639208,Hyderabad,Arunachal Pradesh,India,627187,Regular,2025-04-22,2026-12-19T12:37:37.062689
+CUST00206,Abhiram,Arora,customer00206@example.com,6915594284,Bangalore,Punjab,India,527636,VIP,2025-07-19,2026-12-19T12:37:37.062689
+CUST00207,Janya,Rattan,customer00207@example.com,7292931438,Chennai,Chhattisgarh,India,702672,VIP,2026-08-24,2026-12-19T12:37:37.062689
+CUST00208,Zansi,Walla,customer00208@example.com,7448906120,Hyderabad,Uttarakhand,India,754558,Premium,2026-05-03,2026-12-19T12:37:37.062689
+CUST00209,Aarini,Padmanabhan,customer00209@example.com,6159399824,Kochi,Meghalaya,India,169472,VIP,2024-09-04,2026-12-19T12:37:37.062689
+CUST00210,Geetika,Sama,customer00210@example.com,1125355449,Chennai,Tripura,India,987622,Premium,2024-01-23,2026-12-19T12:37:37.062689
+CUST00211,Jeremiah,Keer,customer00211@example.com,1326111780,Chennai,Tripura,India,149216,Regular,2025-04-12,2026-12-19T12:37:37.062689
+CUST00212,Veer,Kota,customer00212@example.com,7228200557,Delhi,Nagaland,India,282997,Premium,2026-08-25,2026-12-19T12:37:37.062689
+CUST00213,Radhika,Viswanathan,customer00213@example.com,5783174564,Hyderabad,Andhra Pradesh,India,547807,Premium,2025-12-29,2026-12-19T12:37:37.062689
+CUST00214,Chandani,Andra,customer00214@example.com,4930853686,Mumbai,Tamil Nadu,India,634163,VIP,2026-02-28,2026-12-19T12:37:37.062689
+CUST00215,Anita,Mane,customer00215@example.com,6312241797,Mumbai,Gujarat,India,020802,VIP,2024-05-25,2026-12-19T12:37:37.062689
+CUST00216,Baghyawati,Luthra,customer00216@example.com,7031207356,Bangalore,Manipur,India,512046,Premium,2024-04-07,2026-12-19T12:37:37.062689
+CUST00217,Upma,Golla,customer00217@example.com,4601367303,Jaipur,Sikkim,India,764520,Premium,2026-04-20,2026-12-19T12:37:37.062689
+CUST00218,Jason,Kulkarni,customer00218@example.com,4350313650,Kochi,Bihar,India,300979,VIP,2024-08-15,2026-12-19T12:37:37.062689
+CUST00219,Kamya,Chakraborty,customer00219@example.com,2719500528,Chennai,Haryana,India,857306,Regular,2025-06-27,2026-12-19T12:37:37.062689
+CUST00220,Krish,Krishna,customer00220@example.com,7784873928,Chennai,Himachal Pradesh,India,182744,Regular,2026-04-08,2026-12-19T12:37:37.062689
+CUST00221,Jeevika,Setty,customer00221@example.com,8620959351,Kolkata,Mizoram,India,829456,Regular,2026-09-09,2026-12-19T12:37:37.062689
+CUST00222,Ekanta,Choudhry,customer00222@example.com,8102203173,Chennai,Rajasthan,India,789940,VIP,2025-07-10,2026-12-19T12:37:37.062689
+CUST00223,Timothy,Bobal,customer00223@example.com,3717058650,Pune,Arunachal Pradesh,India,413811,Premium,2024-12-11,2026-12-19T12:37:37.062689
+CUST00224,Lekha,Gupta,customer00224@example.com,8392886195,Mumbai,Goa,India,868528,Premium,2026-07-07,2026-12-19T12:37:37.062689
+CUST00225,Saanvi,Pandey,customer00225@example.com,8556659398,Chennai,Telangana,India,577600,VIP,2025-03-04,2026-12-19T12:37:37.062689
+CUST00226,Amol,Vasa,customer00226@example.com,4043350488,Bangalore,Chhattisgarh,India,075224,Premium,2025-07-11,2026-12-19T12:37:37.062689
+CUST00227,Zaid,Kaul,customer00227@example.com,4196931572,Hyderabad,Punjab,India,096105,Premium,2025-06-11,2026-12-19T12:37:37.062689
+CUST00228,Radha,Saha,customer00228@example.com,3906048058,Mumbai,Mizoram,India,206799,Regular,2026-02-10,2026-12-19T12:37:37.062689
+CUST00229,Gautam,Kapadia,customer00229@example.com,4622517908,Ahmedabad,Madhya Pradesh,India,227837,Premium,2025-08-24,2026-12-19T12:37:37.062689
+CUST00230,Rohan,Viswanathan,customer00230@example.com,3146591166,Delhi,Karnataka,India,904259,Regular,2025-11-04,2026-12-19T12:37:37.062689
+CUST00231,Madhav,Sastry,customer00231@example.com,3352110392,Mumbai,Tamil Nadu,India,477053,Regular,2026-04-02,2026-12-19T12:37:37.062689
+CUST00232,Siddharth,Jani,customer00232@example.com,8792069804,Mumbai,Gujarat,India,070164,Premium,2026-10-13,2026-12-19T12:37:37.062689
+CUST00233,Jagvi,Chokshi,customer00233@example.com,4636815798,Pune,Mizoram,India,800384,Premium,2025-05-20,2026-12-19T12:37:37.062689
+CUST00234,Vrishti,Ramaswamy,customer00234@example.com,0555438404,Bangalore,Himachal Pradesh,India,256216,Premium,2026-03-06,2026-12-19T12:37:37.062689
+CUST00235,Utkarsh,Sahni,customer00235@example.com,9264957823,Pune,Sikkim,India,248262,VIP,2026-10-03,2026-12-19T12:37:37.062689
+CUST00236,Nakul,Nadkarni,customer00236@example.com,8812520566,Jaipur,Chhattisgarh,India,122099,Premium,2025-02-05,2026-12-19T12:37:37.062689
+CUST00237,Vihaan,Kata,customer00237@example.com,0517289752,Jaipur,Chhattisgarh,India,330604,Premium,2025-09-20,2026-12-19T12:37:37.062689
+CUST00238,Tristan,Jain,customer00238@example.com,1279757366,Hyderabad,Telangana,India,699988,Regular,2026-09-10,2026-12-19T12:37:37.062689
+CUST00239,Balvan,Verma,customer00239@example.com,7703886086,Delhi,Jharkhand,India,644726,Regular,2025-03-20,2026-12-19T12:37:37.062689
+CUST00240,Chatura,Varughese,customer00240@example.com,7718129826,Kochi,Andhra Pradesh,India,793714,Premium,2025-05-05,2026-12-19T12:37:37.062689
+CUST00241,Nihal,Dasgupta,customer00241@example.com,1751868926,Hyderabad,Tripura,India,592222,Regular,2024-03-07,2026-12-19T12:37:37.062689
+CUST00242,Oni,Morar,customer00242@example.com,7421230940,Kochi,Nagaland,India,973397,Premium,2025-11-22,2026-12-19T12:37:37.062689
+CUST00243,Nimrat,Sathe,customer00243@example.com,9903849830,Pune,Rajasthan,India,020994,VIP,2025-05-16,2026-12-19T12:37:37.062689
+CUST00244,Gagan,Bawa,customer00244@example.com,6224999827,Pune,Assam,India,556168,Premium,2024-03-28,2026-12-19T12:37:37.062689
+CUST00245,Brinda,Sinha,customer00245@example.com,1458683390,Kochi,Assam,India,946954,VIP,2026-03-14,2026-12-19T12:37:37.062689
+CUST00246,Irya,Dayal,customer00246@example.com,8772934301,Bangalore,Telangana,India,966055,Premium,2026-05-07,2026-12-19T12:37:37.062689
+CUST00247,Simon,Apte,customer00247@example.com,4414488501,Kochi,Telangana,India,235577,Regular,2024-02-12,2026-12-19T12:37:37.062689
+CUST00248,Laban,Subramaniam,customer00248@example.com,7857608495,Delhi,Gujarat,India,512405,Regular,2025-07-23,2026-12-19T12:37:37.062689
+CUST00249,Noah,Ramachandran,customer00249@example.com,9145046173,Kolkata,Gujarat,India,215031,Regular,2025-11-07,2026-12-19T12:37:37.062689
+CUST00250,Yashawini,Bakshi,customer00250@example.com,8235784521,Jaipur,Telangana,India,768104,VIP,2024-02-25,2026-12-19T12:37:37.062689
+CUST00251,Gagan,Nath,customer00251@example.com,0184094353,Mumbai,Nagaland,India,714224,Premium,2024-06-13,2026-12-19T12:37:37.062689
+CUST00252,Alexander,Varkey,customer00252@example.com,3858542493,Kolkata,Punjab,India,870207,Regular,2026-11-02,2026-12-19T12:37:37.062689
+CUST00253,Chandresh,Cherian,customer00253@example.com,0166299795,Pune,Tamil Nadu,India,792171,VIP,2025-11-25,2026-12-19T12:37:37.062689
+CUST00254,Dayita,Shroff,customer00254@example.com,3329456255,Pune,Assam,India,157724,VIP,2025-06-12,2026-12-19T12:37:37.062689
+CUST00255,Joshua,Trivedi,customer00255@example.com,6158148769,Bangalore,Haryana,India,761539,VIP,2025-10-18,2026-12-19T12:37:37.062689
+CUST00256,Radhika,Oommen,customer00256@example.com,2197199758,Delhi,Jharkhand,India,191965,VIP,2026-01-24,2026-12-19T12:37:37.062689
+CUST00257,Darsh,Chana,customer00257@example.com,2902278469,Delhi,Gujarat,India,494651,VIP,2026-06-11,2026-12-19T12:37:37.062689
+CUST00258,Abhiram,Uppal,customer00258@example.com,2405800851,Kolkata,Maharashtra,India,566668,Premium,2024-11-11,2026-12-19T12:37:37.062689
+CUST00259,Oscar,Soman,customer00259@example.com,3865624220,Kolkata,Telangana,India,621267,VIP,2026-07-14,2026-12-19T12:37:37.062689
+CUST00260,Pavani,Gole,customer00260@example.com,8687653269,Delhi,West Bengal,India,846895,VIP,2024-02-08,2026-12-19T12:37:37.062689
+CUST00261,Baljiwan,Subramanian,customer00261@example.com,1971284781,Chennai,Haryana,India,189490,Regular,2025-06-04,2026-12-19T12:37:37.062689
+CUST00262,Advay,Singh,customer00262@example.com,8795654420,Kolkata,Himachal Pradesh,India,792904,VIP,2026-08-14,2026-12-19T12:37:37.062689
+CUST00263,Avi,Mangat,customer00263@example.com,1281442944,Kolkata,Punjab,India,927524,VIP,2024-12-19,2026-12-19T12:37:37.062689
+CUST00264,Vedhika,Golla,customer00264@example.com,5129276637,Chennai,Telangana,India,041027,VIP,2025-08-29,2026-12-19T12:37:37.062689
+CUST00265,Vamakshi,Mitra,customer00265@example.com,8366742860,Kochi,Sikkim,India,801856,Premium,2026-07-24,2026-12-19T12:37:37.062689
+CUST00266,Anjali,Nayak,customer00266@example.com,4149673938,Kolkata,Nagaland,India,010618,VIP,2024-05-28,2026-12-19T12:37:37.062689
+CUST00267,Sanaya,Panchal,customer00267@example.com,4430091093,Hyderabad,Assam,India,692124,Premium,2025-03-20,2026-12-19T12:37:37.062689
+CUST00268,Unni,Borra,customer00268@example.com,4654214066,Delhi,Uttarakhand,India,271739,Regular,2025-08-19,2026-12-19T12:37:37.062689
+CUST00269,Pranav,Swamy,customer00269@example.com,2863917410,Kolkata,Telangana,India,707200,VIP,2026-10-16,2026-12-19T12:37:37.062689
+CUST00270,Madhavi,Lata,customer00270@example.com,5690877661,Kochi,Madhya Pradesh,India,198554,VIP,2025-09-01,2026-12-19T12:37:37.062689
+CUST00271,Christopher,Chana,customer00271@example.com,8517432806,Pune,Bihar,India,717320,Premium,2024-10-13,2026-12-19T12:37:37.062689
+CUST00272,Aryan,Khare,customer00272@example.com,6184787005,Ahmedabad,Madhya Pradesh,India,387829,Premium,2024-12-14,2026-12-19T12:37:37.062689
+CUST00273,Ekbal,Bansal,customer00273@example.com,7079032020,Mumbai,Punjab,India,911179,VIP,2026-08-01,2026-12-19T12:37:37.062689
+CUST00274,Thomas,Bhatnagar,customer00274@example.com,6565198253,Ahmedabad,Karnataka,India,142625,VIP,2026-04-26,2026-12-19T12:37:37.062689
+CUST00275,Nitesh,Sarna,customer00275@example.com,9021962071,Chennai,Assam,India,672324,VIP,2026-03-10,2026-12-19T12:37:37.062689
+CUST00276,Shravya,Sabharwal,customer00276@example.com,2909279145,Bangalore,Haryana,India,181958,Premium,2026-02-14,2026-12-19T12:37:37.062689
+CUST00277,Theodore,Shetty,customer00277@example.com,4031277220,Jaipur,Gujarat,India,459701,VIP,2024-03-09,2026-12-19T12:37:37.062689
+CUST00278,Patrick,Dugar,customer00278@example.com,7811379956,Kochi,Tripura,India,531363,Premium,2025-07-24,2026-12-19T12:37:37.062689
+CUST00279,Thomas,Borah,customer00279@example.com,9706239726,Bangalore,Telangana,India,543520,Regular,2026-05-20,2026-12-19T12:37:37.062689
+CUST00280,Darpan,Mand,customer00280@example.com,1776253492,Delhi,Nagaland,India,168739,Regular,2025-12-23,2026-12-19T12:37:37.062689
+CUST00281,Turvi,Mallick,customer00281@example.com,6335693929,Mumbai,Arunachal Pradesh,India,806867,Regular,2024-05-19,2026-12-19T12:37:37.062689
+CUST00282,Sneha,Tandon,customer00282@example.com,1806325431,Hyderabad,Goa,India,990772,Regular,2025-09-08,2026-12-19T12:37:37.062689
+CUST00283,Qasim,Prabhakar,customer00283@example.com,0165804649,Mumbai,Uttar Pradesh,India,950850,Premium,2024-06-08,2026-12-19T12:37:37.062689
+CUST00284,Leela,Pau,customer00284@example.com,9055281832,Kochi,Bihar,India,933554,Regular,2026-02-08,2026-12-19T12:37:37.062689
+CUST00285,Pallavi,Malhotra,customer00285@example.com,1557788178,Ahmedabad,Punjab,India,137116,Premium,2024-09-21,2026-12-19T12:37:37.062689
+CUST00286,Bhavya,Bose,customer00286@example.com,2412723804,Kochi,Meghalaya,India,670431,Regular,2024-01-22,2026-12-19T12:37:37.062689
+CUST00287,Vincent,Venkatesh,customer00287@example.com,6955798877,Kolkata,Uttar Pradesh,India,243754,Premium,2024-03-01,2026-12-19T12:37:37.062689
+CUST00288,Manbir,Pandit,customer00288@example.com,7292842222,Kolkata,Karnataka,India,745238,Regular,2024-02-10,2026-12-19T12:37:37.062689
+CUST00289,Edhitha,Padmanabhan,customer00289@example.com,5782841067,Chennai,Chhattisgarh,India,885474,VIP,2026-05-28,2026-12-19T12:37:37.062689
+CUST00290,Manan,Sathe,customer00290@example.com,1702814069,Hyderabad,Assam,India,093983,Regular,2025-02-22,2026-12-19T12:37:37.062689
+CUST00291,Rohan,Bajaj,customer00291@example.com,8718637599,Kolkata,Madhya Pradesh,India,656504,Regular,2025-06-06,2026-12-19T12:37:37.062689
+CUST00292,Indali,Morar,customer00292@example.com,8137674266,Chennai,Assam,India,347851,VIP,2026-06-23,2026-12-19T12:37:37.062689
+CUST00293,Keya,Chakrabarti,customer00293@example.com,6462879232,Jaipur,Meghalaya,India,494787,Premium,2024-12-01,2026-12-19T12:37:37.062689
+CUST00294,Avi,Agate,customer00294@example.com,4471462730,Hyderabad,Assam,India,979647,VIP,2024-06-21,2026-12-19T12:37:37.062689
+CUST00295,Kashvi,Vala,customer00295@example.com,4290257252,Mumbai,Maharashtra,India,044818,Regular,2024-10-15,2026-12-19T12:37:37.062689
+CUST00296,Qadim,Chandra,customer00296@example.com,8554451895,Ahmedabad,Mizoram,India,576521,Regular,2024-11-21,2026-12-19T12:37:37.062689
+CUST00297,Mohammed,Thakur,customer00297@example.com,3898881671,Ahmedabad,Meghalaya,India,452798,VIP,2025-06-02,2026-12-19T12:37:37.062689
+CUST00298,Orinder,Modi,customer00298@example.com,1322342321,Jaipur,Andhra Pradesh,India,603108,VIP,2026-06-27,2026-12-19T12:37:37.062689
+CUST00299,Daniel,Singh,customer00299@example.com,4014011939,Kochi,Andhra Pradesh,India,249552,Premium,2026-02-03,2026-12-19T12:37:37.062689
+CUST00300,Wyatt,Tiwari,customer00300@example.com,1908334280,Ahmedabad,West Bengal,India,592712,VIP,2025-06-22,2026-12-19T12:37:37.062689
+CUST00301,Ladli,Samra,customer00301@example.com,8361517182,Jaipur,Nagaland,India,157164,Premium,2025-11-27,2026-12-19T12:37:37.062689
+CUST00302,Devika,Sawhney,customer00302@example.com,8646317520,Jaipur,Manipur,India,126691,Premium,2024-09-06,2026-12-19T12:37:37.062689
+CUST00303,Dhruv,Patla,customer00303@example.com,5396136749,Chennai,Kerala,India,967842,VIP,2025-11-24,2026-12-19T12:37:37.062689
+CUST00304,Hritik,Das,customer00304@example.com,7732010170,Ahmedabad,Sikkim,India,249911,Premium,2026-10-10,2026-12-19T12:37:37.062689
+CUST00305,Zinal,Tailor,customer00305@example.com,3477848588,Delhi,Bihar,India,756770,Regular,2024-02-08,2026-12-19T12:37:37.062689
+CUST00306,Peter,Mitter,customer00306@example.com,7624671978,Delhi,Meghalaya,India,806479,VIP,2025-07-27,2026-12-19T12:37:37.062689
+CUST00307,Ira,Mane,customer00307@example.com,0090255905,Ahmedabad,Kerala,India,650333,VIP,2026-09-20,2026-12-19T12:37:37.062689
+CUST00308,Devika,Chad,customer00308@example.com,4152085076,Mumbai,Himachal Pradesh,India,790569,Premium,2025-08-16,2026-12-19T12:37:37.062689
+CUST00309,Ekantika,Chaudhari,customer00309@example.com,1357852945,Ahmedabad,Rajasthan,India,834404,Regular,2026-05-27,2026-12-19T12:37:37.062689
+CUST00310,Neelima,Kara,customer00310@example.com,9195419876,Delhi,Rajasthan,India,846853,Regular,2025-09-22,2026-12-19T12:37:37.062689
+CUST00311,Neelima,Krishnamurthy,customer00311@example.com,8208297374,Delhi,Odisha,India,835723,Premium,2024-08-08,2026-12-19T12:37:37.062689
+CUST00312,Charita,Saran,customer00312@example.com,5136442493,Pune,Chhattisgarh,India,034778,VIP,2025-10-26,2026-12-19T12:37:37.062689
+CUST00313,Pahal,Bansal,customer00313@example.com,2420448207,Bangalore,Karnataka,India,165162,Regular,2024-12-19,2026-12-19T12:37:37.062689
+CUST00314,Isaac,Tella,customer00314@example.com,8984713915,Chennai,Uttar Pradesh,India,632123,Regular,2025-02-17,2026-12-19T12:37:37.062689
+CUST00315,Ria,Rege,customer00315@example.com,9078515867,Kolkata,Kerala,India,540900,VIP,2026-10-27,2026-12-19T12:37:37.062689
+CUST00316,Wriddhish,Kulkarni,customer00316@example.com,4518376064,Chennai,Jharkhand,India,275604,VIP,2024-04-21,2026-12-19T12:37:37.062689
+CUST00317,Vyanjana,Sinha,customer00317@example.com,5612481569,Mumbai,Tamil Nadu,India,027206,Regular,2024-10-24,2026-12-19T12:37:37.062689
+CUST00318,Dalaja,Murthy,customer00318@example.com,1238296577,Kolkata,Sikkim,India,431652,Premium,2025-08-21,2026-12-19T12:37:37.062689
+CUST00319,Krishna,Kapur,customer00319@example.com,0893173420,Pune,Punjab,India,215291,VIP,2024-01-09,2026-12-19T12:37:37.062689
+CUST00320,Radhika,Setty,customer00320@example.com,1333447626,Ahmedabad,Uttarakhand,India,362620,Premium,2025-03-13,2026-12-19T12:37:37.062689
+CUST00321,Adweta,Keer,customer00321@example.com,3597107256,Hyderabad,Telangana,India,118005,Regular,2024-12-17,2026-12-19T12:37:37.062689
+CUST00322,Urishilla,Pandya,customer00322@example.com,0489646528,Kolkata,Himachal Pradesh,India,875721,Premium,2025-04-24,2026-12-19T12:37:37.062689
+CUST00323,Rachita,Dhar,customer00323@example.com,1502745644,Kochi,Karnataka,India,257287,VIP,2024-03-10,2026-12-19T12:37:37.062689
+CUST00324,Ranbir,Dixit,customer00324@example.com,3207427617,Hyderabad,Tamil Nadu,India,771215,VIP,2024-05-12,2026-12-19T12:37:37.062689
+CUST00325,Samar,Mander,customer00325@example.com,2849939089,Kolkata,Haryana,India,150416,Premium,2025-07-21,2026-12-19T12:37:37.062689
+CUST00326,Hitesh,Naik,customer00326@example.com,0177749050,Hyderabad,Telangana,India,304501,Premium,2026-04-16,2026-12-19T12:37:37.062689
+CUST00327,Lakshmi,Chanda,customer00327@example.com,4236103266,Delhi,Jharkhand,India,649251,Premium,2025-07-11,2026-12-19T12:37:37.062689
+CUST00328,Yauvani,Iyengar,customer00328@example.com,7674996165,Kolkata,Rajasthan,India,108573,VIP,2026-09-20,2026-12-19T12:37:37.062689
+CUST00329,Mohammed,Tandon,customer00329@example.com,4761742243,Jaipur,Odisha,India,810818,VIP,2025-10-09,2026-12-19T12:37:37.062689
+CUST00330,Nitara,Chandra,customer00330@example.com,9454918017,Mumbai,Arunachal Pradesh,India,645977,Premium,2026-08-14,2026-12-19T12:37:37.062689
+CUST00331,Alka,Om,customer00331@example.com,3219416800,Mumbai,Goa,India,769749,Premium,2026-08-03,2026-12-19T12:37:37.062689
+CUST00332,Jalsa,Rana,customer00332@example.com,1220310303,Kolkata,Maharashtra,India,147276,Premium,2024-01-21,2026-12-19T12:37:37.062689
+CUST00333,Jackson,Ganesan,customer00333@example.com,7770793349,Hyderabad,Andhra Pradesh,India,667998,Premium,2025-03-14,2026-12-19T12:37:37.062689
+CUST00334,Balhaar,Sura,customer00334@example.com,7899730806,Pune,Assam,India,671795,VIP,2025-11-14,2026-12-19T12:37:37.062689
+CUST00335,Rajata,Bail,customer00335@example.com,4375738395,Kolkata,Jharkhand,India,657293,VIP,2025-03-01,2026-12-19T12:37:37.062689
+CUST00336,Gabriel,Subramanian,customer00336@example.com,2329716743,Chennai,Andhra Pradesh,India,452280,Premium,2024-03-26,2026-12-19T12:37:37.062689
+CUST00337,Geetika,Sani,customer00337@example.com,9318374550,Chennai,West Bengal,India,077119,VIP,2026-07-23,2026-12-19T12:37:37.062689
+CUST00338,Harsh,Barman,customer00338@example.com,2135247871,Jaipur,Uttarakhand,India,137603,Regular,2025-12-23,2026-12-19T12:37:37.062689
+CUST00339,Harita,Mangat,customer00339@example.com,1456532863,Kolkata,Maharashtra,India,850720,VIP,2026-03-01,2026-12-19T12:37:37.062689
+CUST00340,Ekaraj,Chad,customer00340@example.com,5626060290,Kochi,Madhya Pradesh,India,550489,VIP,2024-08-03,2026-12-19T12:37:37.062689
+CUST00341,Netra,Sehgal,customer00341@example.com,8997563410,Hyderabad,Telangana,India,884318,Regular,2026-04-24,2026-12-19T12:37:37.062689
+CUST00342,Devika,Verma,customer00342@example.com,2008943468,Kolkata,Himachal Pradesh,India,101749,Regular,2023-12-27,2026-12-19T12:37:37.062689
+CUST00343,Sudiksha,Nori,customer00343@example.com,9989354492,Ahmedabad,Bihar,India,893571,Regular,2024-08-02,2026-12-19T12:37:37.062689
+CUST00344,Pavani,Sabharwal,customer00344@example.com,1062737158,Hyderabad,Mizoram,India,497677,Premium,2025-09-26,2026-12-19T12:37:37.062689
+CUST00345,Nicholas,Dhawan,customer00345@example.com,7728813770,Kolkata,Bihar,India,115940,Premium,2026-03-10,2026-12-19T12:37:37.062689
+CUST00346,Michael,Dalal,customer00346@example.com,4544702296,Mumbai,Gujarat,India,701851,Premium,2024-02-26,2026-12-19T12:37:37.062689
+CUST00347,Omisha,Srivastava,customer00347@example.com,9756792287,Pune,West Bengal,India,199663,Premium,2025-08-24,2026-12-19T12:37:37.062689
+CUST00348,Harinakshi,Zachariah,customer00348@example.com,7412094818,Kolkata,Nagaland,India,983780,Premium,2024-06-22,2026-12-19T12:37:37.062689
+CUST00349,Pranit,Bahl,customer00349@example.com,3397189569,Kolkata,Karnataka,India,260856,Premium,2025-01-21,2026-12-19T12:37:37.062689
+CUST00350,Gavin,Contractor,customer00350@example.com,8242241246,Bangalore,Karnataka,India,004615,Premium,2024-07-27,2026-12-19T12:37:37.062689
+CUST00351,Nitara,Naik,customer00351@example.com,6103399378,Hyderabad,Himachal Pradesh,India,578617,VIP,2024-02-01,2026-12-19T12:37:37.062689
+CUST00352,Nikita,Kaur,customer00352@example.com,4891382496,Jaipur,Gujarat,India,582386,Regular,2026-04-29,2026-12-19T12:37:37.062689
+CUST00353,Siya,Barman,customer00353@example.com,7942007494,Pune,Odisha,India,028914,Regular,2024-05-06,2026-12-19T12:37:37.062689
+CUST00354,Megha,Das,customer00354@example.com,8463985547,Bangalore,Karnataka,India,795020,VIP,2026-07-21,2026-12-19T12:37:37.062689
+CUST00355,Vamakshi,Agrawal,customer00355@example.com,2687681180,Hyderabad,Uttarakhand,India,956201,Regular,2025-12-06,2026-12-19T12:37:37.062689
+CUST00356,Kamala,Hans,customer00356@example.com,0304531943,Mumbai,Arunachal Pradesh,India,793036,Regular,2024-06-08,2026-12-19T12:37:37.062689
+CUST00357,Arunima,Tella,customer00357@example.com,2839992192,Hyderabad,Odisha,India,843089,VIP,2025-01-14,2026-12-19T12:37:37.062689
+CUST00358,Sudiksha,Agate,customer00358@example.com,0566418775,Chennai,Arunachal Pradesh,India,687506,Regular,2024-10-16,2026-12-19T12:37:37.062689
+CUST00359,Gaurika,Bumb,customer00359@example.com,3613325411,Chennai,Uttar Pradesh,India,954317,Premium,2024-12-23,2026-12-19T12:37:37.062689
+CUST00360,Harini,Bhagat,customer00360@example.com,8319971791,Bangalore,Madhya Pradesh,India,120704,VIP,2026-07-24,2026-12-19T12:37:37.062689
+CUST00361,Rachana,Bhatti,customer00361@example.com,0804661963,Mumbai,Manipur,India,769915,Premium,2026-09-25,2026-12-19T12:37:37.062689
+CUST00362,Atharv,Setty,customer00362@example.com,9311091939,Delhi,Kerala,India,797232,Premium,2024-02-25,2026-12-19T12:37:37.062689
+CUST00363,Darpan,Datta,customer00363@example.com,9685498227,Chennai,Jharkhand,India,089203,VIP,2026-02-13,2026-12-19T12:37:37.062689
+CUST00364,Chatura,Sami,customer00364@example.com,3331537795,Kochi,Punjab,India,652170,VIP,2026-01-27,2026-12-19T12:37:37.062689
+CUST00365,Theodore,Aggarwal,customer00365@example.com,3793375636,Bangalore,Andhra Pradesh,India,508124,Regular,2025-11-02,2026-12-19T12:37:37.062689
+CUST00366,Robert,Parsa,customer00366@example.com,0334234258,Delhi,Andhra Pradesh,India,410261,Regular,2025-05-27,2026-12-19T12:37:37.062689
+CUST00367,Shivansh,Mody,customer00367@example.com,3552896112,Kochi,Nagaland,India,559630,Regular,2026-08-01,2026-12-19T12:37:37.062689
+CUST00368,Ranbir,Wason,customer00368@example.com,2530428973,Delhi,Assam,India,868578,VIP,2025-12-09,2026-12-19T12:37:37.062689
+CUST00369,Praneel,Nagy,customer00369@example.com,8777496903,Kolkata,West Bengal,India,634669,Premium,2024-08-19,2026-12-19T12:37:37.062689
+CUST00370,Kavya,Kumar,customer00370@example.com,2147853907,Mumbai,Maharashtra,India,766575,Regular,2025-02-15,2026-12-19T12:37:37.062689
+CUST00371,Lavanya,Bakshi,customer00371@example.com,7341514888,Kochi,Bihar,India,150835,VIP,2024-10-19,2026-12-19T12:37:37.062689
+CUST00372,Forum,Krishna,customer00372@example.com,4392840445,Mumbai,Tripura,India,782633,Regular,2024-11-09,2026-12-19T12:37:37.062689
+CUST00373,Urvi,Kaur,customer00373@example.com,7515366377,Delhi,Chhattisgarh,India,407553,VIP,2025-09-30,2026-12-19T12:37:37.062689
+CUST00374,Pavani,Raval,customer00374@example.com,5909022599,Kochi,Madhya Pradesh,India,618637,Regular,2024-06-04,2026-12-19T12:37:37.062689
+CUST00375,Falguni,Seth,customer00375@example.com,1218209702,Kochi,Jharkhand,India,348170,Regular,2025-07-13,2026-12-19T12:37:37.062689
+CUST00376,Zarna,Apte,customer00376@example.com,5662128671,Pune,West Bengal,India,467299,VIP,2025-04-14,2026-12-19T12:37:37.062689
+CUST00377,Samaksh,Thakkar,customer00377@example.com,4302716938,Kolkata,Manipur,India,901475,VIP,2025-03-25,2026-12-19T12:37:37.062689
+CUST00378,Mahika,Gill,customer00378@example.com,3296762916,Pune,Himachal Pradesh,India,137681,Regular,2025-07-13,2026-12-19T12:37:37.062689
+CUST00379,Faraj,Cheema,customer00379@example.com,6724380701,Jaipur,Telangana,India,360041,VIP,2024-07-18,2026-12-19T12:37:37.062689
+CUST00380,Eta,Shetty,customer00380@example.com,7118372742,Pune,Bihar,India,418621,Regular,2026-10-26,2026-12-19T12:37:37.062689
+CUST00381,Advay,Mahajan,customer00381@example.com,7523083708,Kolkata,Manipur,India,900633,Premium,2025-07-22,2026-12-19T12:37:37.062689
+CUST00382,William,Iyengar,customer00382@example.com,0600531312,Bangalore,Mizoram,India,558393,Premium,2026-04-08,2026-12-19T12:37:37.062689
+CUST00383,Megha,Sangha,customer00383@example.com,3315520650,Pune,Haryana,India,495013,VIP,2025-09-17,2026-12-19T12:37:37.062689
+CUST00384,Charvi,Tata,customer00384@example.com,8924195625,Ahmedabad,Assam,India,099768,VIP,2026-09-09,2026-12-19T12:37:37.062689
+CUST00385,Viraj,Thakur,customer00385@example.com,3091436391,Chennai,Meghalaya,India,326303,Premium,2026-07-05,2026-12-19T12:37:37.062689
+CUST00386,Sachi,Narasimhan,customer00386@example.com,4508640355,Chennai,Arunachal Pradesh,India,396852,VIP,2025-11-05,2026-12-19T12:37:37.062689
+CUST00387,Abeer,Bhattacharyya,customer00387@example.com,1302321298,Jaipur,Assam,India,742336,VIP,2024-09-18,2026-12-19T12:37:37.062689
+CUST00388,Yuvraj,Mitter,customer00388@example.com,9734715662,Delhi,Mizoram,India,270661,VIP,2025-03-29,2026-12-19T12:37:37.062689
+CUST00389,Michael,Gill,customer00389@example.com,6747468971,Jaipur,Gujarat,India,300857,Premium,2025-09-07,2026-12-19T12:37:37.062689
+CUST00390,Ojasvi,Rana,customer00390@example.com,6749160169,Ahmedabad,Himachal Pradesh,India,875066,Premium,2025-01-05,2026-12-19T12:37:37.062689
+CUST00391,Xavier,Sridhar,customer00391@example.com,5024972439,Kochi,Bihar,India,669183,Premium,2025-10-06,2026-12-19T12:37:37.062689
+CUST00392,Noah,Sane,customer00392@example.com,4886946119,Pune,Telangana,India,640270,Regular,2024-05-17,2026-12-19T12:37:37.062689
+CUST00393,Ekaraj,Sahni,customer00393@example.com,4622522372,Bangalore,Odisha,India,230234,Premium,2025-09-14,2026-12-19T12:37:37.062689
+CUST00394,Ridhi,Chopra,customer00394@example.com,1416141509,Ahmedabad,Sikkim,India,004090,Regular,2024-05-17,2026-12-19T12:37:37.062689
+CUST00395,Siddharth,Vig,customer00395@example.com,6984775965,Ahmedabad,Uttarakhand,India,566905,VIP,2025-05-15,2026-12-19T12:37:37.062689
+CUST00396,Harish,Aggarwal,customer00396@example.com,6209184357,Kochi,Maharashtra,India,050505,VIP,2026-11-06,2026-12-19T12:37:37.062689
+CUST00397,Sachi,Kaur,customer00397@example.com,6915671649,Kolkata,Odisha,India,271487,Premium,2024-09-05,2026-12-19T12:37:37.078644
+CUST00398,Sanaya,D’Alia,customer00398@example.com,8333211602,Hyderabad,Haryana,India,712871,Premium,2025-05-18,2026-12-19T12:37:37.078644
+CUST00399,Udarsh,Bhattacharyya,customer00399@example.com,6686334141,Pune,Telangana,India,195256,Regular,2026-06-02,2026-12-19T12:37:37.078644
+CUST00400,Aarav,Mukhopadhyay,customer00400@example.com,9836655289,Ahmedabad,Madhya Pradesh,India,875243,Regular,2026-02-02,2026-12-19T12:37:37.078644
+CUST00401,Tamanna,Din,customer00401@example.com,2095481497,Pune,Tamil Nadu,India,052330,Premium,2024-09-22,2026-12-19T12:37:37.078644
+CUST00402,Vinaya,Ramanathan,customer00402@example.com,2086567566,Pune,Jharkhand,India,861259,Premium,2024-03-12,2026-12-19T12:37:37.078644
+CUST00403,Daksha,Shankar,customer00403@example.com,9277423330,Kochi,Sikkim,India,662015,VIP,2025-12-24,2026-12-19T12:37:37.078644
+CUST00404,Praneel,Ben,customer00404@example.com,8596263013,Delhi,Tamil Nadu,India,617647,VIP,2025-07-11,2026-12-19T12:37:37.078644
+CUST00405,Advay,Dar,customer00405@example.com,1178309997,Hyderabad,Goa,India,764921,VIP,2025-05-07,2026-12-19T12:37:37.078644
+CUST00406,Devansh,Yogi,customer00406@example.com,6068887189,Mumbai,Sikkim,India,292087,Regular,2025-04-20,2026-12-19T12:37:37.078644
+CUST00407,Jason,Baral,customer00407@example.com,9321840118,Mumbai,Goa,India,034084,VIP,2026-10-07,2026-12-19T12:37:37.078644
+CUST00408,Sai,Dey,customer00408@example.com,5859883103,Kolkata,Jharkhand,India,298395,Premium,2025-02-21,2026-12-19T12:37:37.078644
+CUST00409,Kabir,Sami,customer00409@example.com,8446267146,Jaipur,Assam,India,359892,Regular,2025-09-30,2026-12-19T12:37:37.078644
+CUST00410,Mitesh,Mutti,customer00410@example.com,6093141818,Ahmedabad,Rajasthan,India,554234,VIP,2024-01-03,2026-12-19T12:37:37.078644
+CUST00411,Guneet,Purohit,customer00411@example.com,6112849718,Ahmedabad,Nagaland,India,910256,Premium,2024-09-24,2026-12-19T12:37:37.078644
+CUST00412,Hemani,Wali,customer00412@example.com,7924082226,Hyderabad,Telangana,India,396727,Regular,2025-06-20,2026-12-19T12:37:37.078644
+CUST00413,Upadhriti,Thakkar,customer00413@example.com,4683414651,Delhi,Assam,India,901487,Regular,2024-01-04,2026-12-19T12:37:37.078644
+CUST00414,Panini,Trivedi,customer00414@example.com,7788160930,Kolkata,Haryana,India,972832,VIP,2024-04-13,2026-12-19T12:37:37.078644
+CUST00415,Jeevika,Deol,customer00415@example.com,0676251538,Mumbai,Meghalaya,India,430963,Premium,2025-04-05,2026-12-19T12:37:37.078644
+CUST00416,Yutika,Banik,customer00416@example.com,9705097545,Kochi,Telangana,India,650167,Premium,2024-10-20,2026-12-19T12:37:37.078644
+CUST00417,Frado,Wadhwa,customer00417@example.com,6170243765,Ahmedabad,Goa,India,177225,VIP,2025-10-23,2026-12-19T12:37:37.078644
+CUST00418,Abdul,Parmer,customer00418@example.com,1340266502,Jaipur,Bihar,India,787256,Premium,2026-02-05,2026-12-19T12:37:37.078644
+CUST00419,Lopa,Deep,customer00419@example.com,1022580305,Kolkata,Maharashtra,India,447163,VIP,2026-08-04,2026-12-19T12:37:37.078644
+CUST00420,Michael,Vaidya,customer00420@example.com,3414363718,Jaipur,West Bengal,India,312604,Premium,2024-10-12,2026-12-19T12:37:37.078644
+CUST00421,Madhav,Sandhu,customer00421@example.com,9310668433,Pune,Arunachal Pradesh,India,041454,VIP,2025-06-16,2026-12-19T12:37:37.078644
+CUST00422,Omya,Koshy,customer00422@example.com,0200053474,Ahmedabad,Goa,India,755411,Premium,2026-10-23,2026-12-19T12:37:37.078644
+CUST00423,Agastya,De,customer00423@example.com,5598953439,Delhi,Chhattisgarh,India,093371,Premium,2024-04-13,2026-12-19T12:37:37.078644
+CUST00424,Hemal,Mitra,customer00424@example.com,3820236848,Mumbai,Rajasthan,India,617688,Regular,2024-01-21,2026-12-19T12:37:37.078644
+CUST00425,Ojas,Mahal,customer00425@example.com,4090367881,Mumbai,Madhya Pradesh,India,694320,Premium,2024-08-23,2026-12-19T12:37:37.078644
+CUST00426,Tejas,Andra,customer00426@example.com,8844344812,Bangalore,Haryana,India,024240,VIP,2026-09-11,2026-12-19T12:37:37.078644
+CUST00427,Yuvraj,Kade,customer00427@example.com,0595518426,Jaipur,Arunachal Pradesh,India,534240,VIP,2026-04-01,2026-12-19T12:37:37.078644
+CUST00428,Hitesh,Raja,customer00428@example.com,9837354396,Chennai,Telangana,India,527172,Regular,2025-12-01,2026-12-19T12:37:37.078644
+CUST00429,Qasim,Goda,customer00429@example.com,9724042269,Mumbai,Assam,India,376182,VIP,2024-01-06,2026-12-19T12:37:37.078644
+CUST00430,Harish,Purohit,customer00430@example.com,0100231429,Ahmedabad,Nagaland,India,132797,Premium,2024-08-28,2026-12-19T12:37:37.078644
+CUST00431,Damyanti,Narula,customer00431@example.com,2308481001,Kochi,Mizoram,India,203036,VIP,2025-08-08,2026-12-19T12:37:37.078644
+CUST00432,Manan,Pandit,customer00432@example.com,3617213145,Kochi,Bihar,India,109226,Premium,2026-03-22,2026-12-19T12:37:37.078644
+CUST00433,Gaurika,Golla,customer00433@example.com,2494514754,Bangalore,Tripura,India,526771,Regular,2024-06-11,2026-12-19T12:37:37.078644
+CUST00434,Prisha,Mallick,customer00434@example.com,1522655767,Delhi,Chhattisgarh,India,668788,Regular,2026-01-22,2026-12-19T12:37:37.078644
+CUST00435,Victor,Rajagopalan,customer00435@example.com,9689313503,Pune,Meghalaya,India,105524,Regular,2025-12-03,2026-12-19T12:37:37.078644
+CUST00436,Maanas,Sama,customer00436@example.com,3302126065,Delhi,Assam,India,920252,Regular,2024-04-19,2026-12-19T12:37:37.078644
+CUST00437,Yash,Bose,customer00437@example.com,9622728476,Jaipur,Jharkhand,India,200928,Regular,2024-08-24,2026-12-19T12:37:37.078644
+CUST00438,Advay,Randhawa,customer00438@example.com,7849843624,Delhi,Chhattisgarh,India,690362,Regular,2026-05-05,2026-12-19T12:37:37.078644
+CUST00439,Faras,Sidhu,customer00439@example.com,5662056341,Hyderabad,Punjab,India,034281,VIP,2024-03-29,2026-12-19T12:37:37.078644
+CUST00440,Siddharth,Apte,customer00440@example.com,3830341990,Delhi,Arunachal Pradesh,India,140546,VIP,2026-02-03,2026-12-19T12:37:37.078644
+CUST00441,Robert,Murty,customer00441@example.com,5215681820,Chennai,Odisha,India,422711,VIP,2024-12-12,2026-12-19T12:37:37.078644
+CUST00442,Tanveer,Dhaliwal,customer00442@example.com,8898572545,Ahmedabad,Tamil Nadu,India,339912,Regular,2026-05-17,2026-12-19T12:37:37.078644
+CUST00443,Widisha,Chatterjee,customer00443@example.com,2481717524,Hyderabad,Odisha,India,511274,VIP,2025-12-23,2026-12-19T12:37:37.078644
+CUST00444,Aahana,Sathe,customer00444@example.com,1970546692,Delhi,West Bengal,India,516874,Premium,2026-11-13,2026-12-19T12:37:37.078644
+CUST00445,Brijesh,Bhandari,customer00445@example.com,8021462961,Ahmedabad,Sikkim,India,577871,Premium,2024-04-30,2026-12-19T12:37:37.078644
+CUST00446,Pranit,Chokshi,customer00446@example.com,6365155973,Pune,Manipur,India,827235,Regular,2026-05-19,2026-12-19T12:37:37.078644
+CUST00447,Azad,Rai,customer00447@example.com,5673030644,Hyderabad,Assam,India,614768,Premium,2024-11-15,2026-12-19T12:37:37.078644
+CUST00448,Aashi,Gour,customer00448@example.com,1654235677,Ahmedabad,Kerala,India,089319,Regular,2026-08-02,2026-12-19T12:37:37.078644
+CUST00449,Maanav,Naik,customer00449@example.com,0272751648,Bangalore,Rajasthan,India,910336,Premium,2026-04-15,2026-12-19T12:37:37.078644
+CUST00450,Ojas,Purohit,customer00450@example.com,5339055044,Ahmedabad,Rajasthan,India,665586,Regular,2026-03-10,2026-12-19T12:37:37.078644
+CUST00451,Gautami,Comar,customer00451@example.com,7652892866,Kochi,Tamil Nadu,India,111096,VIP,2024-05-28,2026-12-19T12:37:37.078644
+CUST00452,Watika,Chaudhry,customer00452@example.com,8904633786,Hyderabad,Bihar,India,766053,Regular,2026-02-14,2026-12-19T12:37:37.078644
+CUST00453,Bhanumati,Loyal,customer00453@example.com,4630600025,Chennai,Karnataka,India,963863,VIP,2026-08-02,2026-12-19T12:37:37.078644
+CUST00454,Maya,Behl,customer00454@example.com,2626582631,Delhi,Rajasthan,India,482531,Regular,2024-05-11,2026-12-19T12:37:37.078644
+CUST00455,Atharv,Sarkar,customer00455@example.com,9209819602,Mumbai,Haryana,India,438364,Regular,2026-10-08,2026-12-19T12:37:37.078644
+CUST00456,Charan,Maharaj,customer00456@example.com,2091179112,Jaipur,Assam,India,753617,Premium,2024-01-22,2026-12-19T12:37:37.078644
+CUST00457,Odika,Borah,customer00457@example.com,1366572240,Kochi,West Bengal,India,155799,VIP,2026-04-15,2026-12-19T12:37:37.078644
+CUST00458,Abdul,Dutt,customer00458@example.com,1390808823,Kochi,Andhra Pradesh,India,231244,Regular,2026-01-05,2026-12-19T12:37:37.078644
+CUST00459,Ryan,Chanda,customer00459@example.com,8477686342,Jaipur,Bihar,India,237676,Premium,2026-07-02,2026-12-19T12:37:37.078644
+CUST00460,Anita,Nagar,customer00460@example.com,9663955172,Ahmedabad,Odisha,India,498560,Premium,2024-06-14,2026-12-19T12:37:37.078644
+CUST00461,Pranit,Naidu,customer00461@example.com,2531355251,Delhi,Tamil Nadu,India,379538,VIP,2024-03-30,2026-12-19T12:37:37.078644
+CUST00462,Lekha,Mander,customer00462@example.com,8318491966,Kolkata,Gujarat,India,770461,Premium,2024-06-28,2026-12-19T12:37:37.078644
+CUST00463,Sneha,Garg,customer00463@example.com,9639040907,Kochi,Arunachal Pradesh,India,501716,VIP,2025-03-30,2026-12-19T12:37:37.078644
+CUST00464,Anvi,Nadig,customer00464@example.com,6185790647,Hyderabad,Punjab,India,030021,VIP,2025-05-03,2026-12-19T12:37:37.078644
+CUST00465,Rajata,Kara,customer00465@example.com,1358004010,Bangalore,Karnataka,India,422971,Regular,2024-07-02,2026-12-19T12:37:37.078644
+CUST00466,Eiravati,Divan,customer00466@example.com,7188397745,Mumbai,Himachal Pradesh,India,158331,Premium,2024-04-13,2026-12-19T12:37:37.078644
+CUST00467,Warda,Bhasin,customer00467@example.com,0376371539,Bangalore,Tripura,India,728123,Regular,2025-07-05,2026-12-19T12:37:37.078644
+CUST00468,Lekha,Sethi,customer00468@example.com,6314624912,Mumbai,Haryana,India,724078,Regular,2025-11-21,2026-12-19T12:37:37.078644
+CUST00469,Indira,Lanka,customer00469@example.com,8156326868,Jaipur,Himachal Pradesh,India,106634,Regular,2024-10-08,2026-12-19T12:37:37.078644
+CUST00470,Neha,Goda,customer00470@example.com,8978610313,Chennai,Odisha,India,318143,Regular,2026-08-08,2026-12-19T12:37:37.078644
+CUST00471,Nidhi,Ramanathan,customer00471@example.com,1347323549,Kolkata,Goa,India,432512,Premium,2024-10-05,2026-12-19T12:37:37.078644
+CUST00472,Gaurangi,Shah,customer00472@example.com,0765024120,Kochi,Odisha,India,737100,Premium,2026-05-18,2026-12-19T12:37:37.078644
+CUST00473,Bina,Kari,customer00473@example.com,2114577584,Delhi,Manipur,India,545897,Regular,2024-06-11,2026-12-19T12:37:37.078644
+CUST00474,Anamika,Venkataraman,customer00474@example.com,2632570396,Mumbai,Gujarat,India,148782,Premium,2025-02-03,2026-12-19T12:37:37.078644
+CUST00475,Ikshita,Narula,customer00475@example.com,9644309859,Delhi,Odisha,India,410727,VIP,2026-11-10,2026-12-19T12:37:37.078644
+CUST00476,Mason,Virk,customer00476@example.com,9824741407,Ahmedabad,Uttarakhand,India,074065,Regular,2026-10-09,2026-12-19T12:37:37.078644
+CUST00477,Aadi,Bedi,customer00477@example.com,2548821423,Mumbai,Jharkhand,India,075366,Premium,2025-08-30,2026-12-19T12:37:37.078644
+CUST00478,Guneet,Lal,customer00478@example.com,9429659234,Kochi,Gujarat,India,414978,VIP,2024-09-28,2026-12-19T12:37:37.078644
+CUST00479,Keya,Sarkar,customer00479@example.com,2875857567,Mumbai,Andhra Pradesh,India,612943,Premium,2026-06-07,2026-12-19T12:37:37.078644
+CUST00480,Yauvani,Prakash,customer00480@example.com,9894062607,Bangalore,Assam,India,415914,VIP,2026-05-15,2026-12-19T12:37:37.078644
+CUST00481,Vasatika,Narula,customer00481@example.com,1980382872,Mumbai,Rajasthan,India,079311,VIP,2023-12-19,2026-12-19T12:37:37.078644
+CUST00482,Michael,Dara,customer00482@example.com,3317087601,Chennai,Goa,India,849791,Premium,2025-10-20,2026-12-19T12:37:37.078644
+CUST00483,Madhav,Bains,customer00483@example.com,2328837744,Chennai,Kerala,India,661766,Regular,2024-08-05,2026-12-19T12:37:37.078644
+CUST00484,Ayaan,Mander,customer00484@example.com,1960940970,Hyderabad,Telangana,India,402588,Regular,2024-11-10,2026-12-19T12:37:37.078644
+CUST00485,Ikshita,Vohra,customer00485@example.com,8122595724,Delhi,Uttarakhand,India,679298,VIP,2026-10-07,2026-12-19T12:37:37.078644
+CUST00486,Aashi,Dayal,customer00486@example.com,9959961002,Kochi,Meghalaya,India,533126,Premium,2025-10-01,2026-12-19T12:37:37.078644
+CUST00487,Devansh,Bhatia,customer00487@example.com,1017590251,Ahmedabad,Rajasthan,India,347743,Regular,2024-10-26,2026-12-19T12:37:37.078644
+CUST00488,Neel,Saraf,customer00488@example.com,1901302056,Ahmedabad,Karnataka,India,873397,VIP,2026-02-04,2026-12-19T12:37:37.078644
+CUST00489,Indira,Parikh,customer00489@example.com,1766191284,Delhi,Haryana,India,985034,VIP,2025-01-12,2026-12-19T12:37:37.078644
+CUST00490,Madhavi,Parmar,customer00490@example.com,2418938984,Kolkata,Nagaland,India,974005,Premium,2025-10-03,2026-12-19T12:37:37.078644
+CUST00491,Advika,Iyer,customer00491@example.com,0238503719,Jaipur,Assam,India,991872,VIP,2025-02-11,2026-12-19T12:37:37.078644
+CUST00492,Benjamin,Chawla,customer00492@example.com,7835674300,Ahmedabad,Punjab,India,087066,Premium,2024-06-30,2026-12-19T12:37:37.078644
+CUST00493,Qushi,Sane,customer00493@example.com,1719553560,Bangalore,Odisha,India,368900,VIP,2025-01-10,2026-12-19T12:37:37.078644
+CUST00494,Dakshesh,Bose,customer00494@example.com,2724055934,Hyderabad,Meghalaya,India,114837,Premium,2025-06-25,2026-12-19T12:37:37.078644
+CUST00495,Thomas,Sawhney,customer00495@example.com,5843845881,Pune,Tamil Nadu,India,413283,VIP,2025-04-05,2026-12-19T12:37:37.078644
+CUST00496,Shivansh,Das,customer00496@example.com,2037710704,Delhi,Jharkhand,India,049670,Regular,2025-08-04,2026-12-19T12:37:37.078644
+CUST00497,Leena,Sawhney,customer00497@example.com,3362680408,Bangalore,Tripura,India,493059,Regular,2025-10-23,2026-12-19T12:37:37.078644
+CUST00498,Prisha,Bhandari,customer00498@example.com,8648769984,Kochi,Telangana,India,204413,VIP,2026-04-10,2026-12-19T12:37:37.078644
+CUST00499,Chakrika,Nazareth,customer00499@example.com,0945449014,Hyderabad,West Bengal,India,770707,VIP,2024-02-14,2026-12-19T12:37:37.078644
+CUST00500,Jagrati,Srinivasan,customer00500@example.com,6091498517,Delhi,Himachal Pradesh,India,232290,VIP,2024-12-14,2026-12-19T12:37:37.078644
+CUST00501,Ishwar,Barad,customer00501@example.com,8795083044,Hyderabad,Tamil Nadu,India,935118,Regular,2025-11-07,2026-12-19T12:37:37.078644
+CUST00502,Isaiah,Vaidya,customer00502@example.com,3359561642,Ahmedabad,Uttar Pradesh,India,565749,VIP,2024-02-05,2026-12-19T12:37:37.078644
+CUST00503,Naveen,Pillay,customer00503@example.com,4290193588,Ahmedabad,Madhya Pradesh,India,261139,Premium,2026-02-08,2026-12-19T12:37:37.078644
+CUST00504,Omya,Yohannan,customer00504@example.com,8097887543,Chennai,Karnataka,India,537513,VIP,2025-11-09,2026-12-19T12:37:37.078644
+CUST00505,Nimrat,Pathak,customer00505@example.com,5881579376,Kolkata,Nagaland,India,692944,VIP,2025-06-01,2026-12-19T12:37:37.078644
+CUST00506,Dipta,Dalal,customer00506@example.com,6682973270,Ahmedabad,Himachal Pradesh,India,120602,Regular,2024-04-10,2026-12-19T12:37:37.078644
+CUST00507,Kevin,Varma,customer00507@example.com,6526834155,Ahmedabad,Bihar,India,157676,Premium,2025-03-12,2026-12-19T12:37:37.078644
+CUST00508,Vansha,Desai,customer00508@example.com,9812099576,Kolkata,Mizoram,India,134750,Premium,2026-05-13,2026-12-19T12:37:37.078644
+CUST00509,Zarna,Vohra,customer00509@example.com,4565220368,Pune,Karnataka,India,542144,VIP,2026-01-12,2026-12-19T12:37:37.078644
+CUST00510,Reva,Kapur,customer00510@example.com,4491342138,Bangalore,Punjab,India,883070,Regular,2025-07-15,2026-12-19T12:37:37.078644
+CUST00511,Samar,Manda,customer00511@example.com,7827411767,Pune,Himachal Pradesh,India,513152,Premium,2026-02-13,2026-12-19T12:37:37.078644
+CUST00512,Gautami,Majumdar,customer00512@example.com,8150618538,Ahmedabad,Chhattisgarh,India,334727,Premium,2024-10-04,2026-12-19T12:37:37.078644
+CUST00513,Watika,Mandal,customer00513@example.com,3183061789,Kolkata,Maharashtra,India,969357,VIP,2026-03-22,2026-12-19T12:37:37.078644
+CUST00514,Pranit,Mital,customer00514@example.com,4776958741,Hyderabad,Maharashtra,India,536127,Premium,2025-04-27,2026-12-19T12:37:37.078644
+CUST00515,Ishaan,Palan,customer00515@example.com,2779630448,Bangalore,Nagaland,India,456676,Premium,2025-08-29,2026-12-19T12:37:37.078644
+CUST00516,Abha,Bhagat,customer00516@example.com,7350476392,Delhi,Punjab,India,298006,Premium,2024-05-07,2026-12-19T12:37:37.078644
+CUST00517,Gauri,Pandit,customer00517@example.com,0835832863,Bangalore,Karnataka,India,383000,Premium,2026-03-15,2026-12-19T12:37:37.078644
+CUST00518,Harsh,Thaker,customer00518@example.com,7024403304,Jaipur,Chhattisgarh,India,111860,Regular,2024-01-10,2026-12-19T12:37:37.078644
+CUST00519,Max,Chandran,customer00519@example.com,3945680447,Jaipur,Rajasthan,India,646136,Premium,2026-05-08,2026-12-19T12:37:37.078644
+CUST00520,Arya,Subramanian,customer00520@example.com,8836076581,Kolkata,Andhra Pradesh,India,375791,Regular,2026-09-12,2026-12-19T12:37:37.078644
+CUST00521,Deepa,Natarajan,customer00521@example.com,1182379312,Mumbai,Mizoram,India,074645,VIP,2024-08-08,2026-12-19T12:37:37.078644
+CUST00522,Balhaar,Nagy,customer00522@example.com,0438787535,Pune,Nagaland,India,161620,VIP,2024-08-26,2026-12-19T12:37:37.078644
+CUST00523,Zinal,Dara,customer00523@example.com,3710672872,Ahmedabad,Andhra Pradesh,India,164485,VIP,2026-07-31,2026-12-19T12:37:37.078644
+CUST00524,Kamya,Gandhi,customer00524@example.com,4839589477,Ahmedabad,Goa,India,056227,Regular,2024-04-01,2026-12-19T12:37:37.078644
+CUST00525,Abdul,Muni,customer00525@example.com,3187510979,Mumbai,Rajasthan,India,503446,Premium,2026-06-13,2026-12-19T12:37:37.078644
+CUST00526,Damini,Pillai,customer00526@example.com,4883192134,Jaipur,Bihar,India,896599,Regular,2026-07-15,2026-12-19T12:37:37.078644
+CUST00527,Aradhana,Solanki,customer00527@example.com,2033192227,Delhi,Arunachal Pradesh,India,876754,Premium,2026-02-03,2026-12-19T12:37:37.078644
+CUST00528,Jacob,Khosla,customer00528@example.com,6675485819,Ahmedabad,Tamil Nadu,India,687741,Regular,2026-05-03,2026-12-19T12:37:37.078644
+CUST00529,Radhika,Pall,customer00529@example.com,0575639836,Hyderabad,Gujarat,India,583094,VIP,2025-05-12,2026-12-19T12:37:37.078644
+CUST00530,Girindra,Pillay,customer00530@example.com,8094047604,Kochi,Uttarakhand,India,797727,Regular,2026-09-19,2026-12-19T12:37:37.078644
+CUST00531,Hemang,Barad,customer00531@example.com,0922216107,Chennai,West Bengal,India,390552,Premium,2026-06-17,2026-12-19T12:37:37.078644
+CUST00532,Jeevika,Varty,customer00532@example.com,6601382412,Jaipur,Punjab,India,862044,Regular,2026-05-07,2026-12-19T12:37:37.078644
+CUST00533,Indali,Dalal,customer00533@example.com,7919711121,Jaipur,Rajasthan,India,203571,Premium,2025-01-05,2026-12-19T12:37:37.078644
+CUST00534,Darika,Halder,customer00534@example.com,4064242956,Bangalore,Gujarat,India,447417,Regular,2025-06-22,2026-12-19T12:37:37.078644
+CUST00535,Januja,Palla,customer00535@example.com,2096289365,Bangalore,Tamil Nadu,India,183437,Premium,2025-01-27,2026-12-19T12:37:37.078644
+CUST00536,Azad,D’Alia,customer00536@example.com,7279559690,Bangalore,West Bengal,India,267551,VIP,2024-10-04,2026-12-19T12:37:37.078644
+CUST00537,Ishita,Mohan,customer00537@example.com,7820797996,Chennai,Himachal Pradesh,India,957640,Premium,2024-12-16,2026-12-19T12:37:37.078644
+CUST00538,Yashica,Chokshi,customer00538@example.com,6496902824,Delhi,Odisha,India,250142,VIP,2025-06-08,2026-12-19T12:37:37.078644
+CUST00539,Tara,Randhawa,customer00539@example.com,7023244123,Delhi,Telangana,India,285072,Premium,2025-06-06,2026-12-19T12:37:37.078644
+CUST00540,Harish,Sinha,customer00540@example.com,3767316252,Ahmedabad,Uttarakhand,India,968157,Premium,2026-10-24,2026-12-19T12:37:37.078644
+CUST00541,Avi,Kapadia,customer00541@example.com,3555809961,Mumbai,Gujarat,India,346156,Premium,2026-09-30,2026-12-19T12:37:37.078644
+CUST00542,Pranit,Sandal,customer00542@example.com,4467046226,Jaipur,Uttar Pradesh,India,516025,Regular,2024-07-05,2026-12-19T12:37:37.078644
+CUST00543,Yashica,Rajagopalan,customer00543@example.com,0766046419,Kolkata,Tripura,India,585126,Regular,2026-03-23,2026-12-19T12:37:37.078644
+CUST00544,Leela,Buch,customer00544@example.com,0594389760,Kochi,Bihar,India,750954,VIP,2025-10-10,2026-12-19T12:37:37.078644
+CUST00545,Geetika,Minhas,customer00545@example.com,8424560754,Chennai,Kerala,India,863218,Regular,2024-05-13,2026-12-19T12:37:37.078644
+CUST00546,Jonathan,Dhillon,customer00546@example.com,6457938970,Delhi,Arunachal Pradesh,India,916815,Premium,2026-09-03,2026-12-19T12:37:37.078644
+CUST00547,Chasmum,Sami,customer00547@example.com,0241613944,Pune,West Bengal,India,059736,VIP,2025-02-17,2026-12-19T12:37:37.078644
+CUST00548,Quincy,Malhotra,customer00548@example.com,9624406306,Delhi,Manipur,India,133053,Regular,2024-03-26,2026-12-19T12:37:37.078644
+CUST00549,Bhavna,Sharma,customer00549@example.com,9586780555,Delhi,Manipur,India,382646,VIP,2024-02-07,2026-12-19T12:37:37.078644
+CUST00550,Farhan,Sur,customer00550@example.com,1385445770,Delhi,Goa,India,966048,VIP,2026-01-19,2026-12-19T12:37:37.078644
+CUST00551,Wahab,Prashad,customer00551@example.com,6911633194,Kochi,Nagaland,India,536945,VIP,2025-07-05,2026-12-19T12:37:37.078644
+CUST00552,Hitesh,Nadkarni,customer00552@example.com,3677472264,Ahmedabad,Tripura,India,216966,Regular,2025-09-16,2026-12-19T12:37:37.078644
+CUST00553,Ranbir,Balakrishnan,customer00553@example.com,2998199605,Ahmedabad,Odisha,India,150968,VIP,2026-02-20,2026-12-19T12:37:37.078644
+CUST00554,Reyansh,Edwin,customer00554@example.com,5327352410,Ahmedabad,Manipur,India,973278,Premium,2026-09-10,2026-12-19T12:37:37.078644
+CUST00555,Indrajit,Narula,customer00555@example.com,3710068761,Pune,Bihar,India,770460,VIP,2025-07-05,2026-12-19T12:37:37.078644
+CUST00556,Mugdha,Vaidya,customer00556@example.com,6112491256,Jaipur,Uttar Pradesh,India,341517,Premium,2026-01-20,2026-12-19T12:37:37.078644
+CUST00557,Yash,Lad,customer00557@example.com,4757494902,Ahmedabad,Andhra Pradesh,India,595442,Premium,2026-05-18,2026-12-19T12:37:37.078644
+CUST00558,Dalaja,Soman,customer00558@example.com,4222946430,Mumbai,Chhattisgarh,India,458867,VIP,2026-08-05,2026-12-19T12:37:37.078644
+CUST00559,Onkar,Padmanabhan,customer00559@example.com,9858567287,Mumbai,Andhra Pradesh,India,534332,VIP,2025-02-23,2026-12-19T12:37:37.078644
+CUST00560,Jagdish,Hegde,customer00560@example.com,7790833506,Kolkata,Assam,India,888107,Regular,2026-05-17,2026-12-19T12:37:37.078644
+CUST00561,Yug,Konda,customer00561@example.com,2337209484,Kolkata,Chhattisgarh,India,033399,Regular,2025-12-29,2026-12-19T12:37:37.078644
+CUST00562,Ucchal,Chaudhari,customer00562@example.com,5137171731,Pune,Punjab,India,490961,VIP,2025-11-05,2026-12-19T12:37:37.078644
+CUST00563,Robert,Shan,customer00563@example.com,4694725878,Ahmedabad,West Bengal,India,548847,VIP,2024-06-09,2026-12-19T12:37:37.078644
+CUST00564,Qabil,Sura,customer00564@example.com,5877221641,Kolkata,Uttarakhand,India,313348,Premium,2025-04-06,2026-12-19T12:37:37.078644
+CUST00565,Ekaja,Wali,customer00565@example.com,1493925236,Chennai,Sikkim,India,587964,Premium,2024-12-08,2026-12-19T12:37:37.078644
+CUST00566,Adya,Sodhi,customer00566@example.com,5245557469,Hyderabad,Tripura,India,065274,Regular,2024-01-18,2026-12-19T12:37:37.078644
+CUST00567,Samaksh,Joshi,customer00567@example.com,4505665883,Jaipur,Manipur,India,113257,VIP,2026-06-27,2026-12-19T12:37:37.078644
+CUST00568,Upma,Batra,customer00568@example.com,7349960105,Pune,Manipur,India,172156,Regular,2024-08-10,2026-12-19T12:37:37.078644
+CUST00569,Matthew,Mistry,customer00569@example.com,8173598488,Ahmedabad,Tripura,India,557325,Regular,2025-12-15,2026-12-19T12:37:37.078644
+CUST00570,Vedant,Sharma,customer00570@example.com,5344902166,Jaipur,Uttarakhand,India,850960,Premium,2026-02-09,2026-12-19T12:37:37.078644
+CUST00571,Eta,Yohannan,customer00571@example.com,4951191818,Hyderabad,Odisha,India,931647,VIP,2025-11-19,2026-12-19T12:37:37.078644
+CUST00572,Max,Narayanan,customer00572@example.com,2957860694,Chennai,Andhra Pradesh,India,356243,Premium,2026-06-13,2026-12-19T12:37:37.078644
+CUST00573,Eta,Walia,customer00573@example.com,3959232342,Chennai,Punjab,India,285155,Regular,2024-12-10,2026-12-19T12:37:37.078644
+CUST00574,Sathvik,Jaggi,customer00574@example.com,2643350271,Ahmedabad,West Bengal,India,607763,Premium,2024-11-02,2026-12-19T12:37:37.078644
+CUST00575,Lajita,Dash,customer00575@example.com,2898123179,Pune,Gujarat,India,185748,VIP,2024-06-09,2026-12-19T12:37:37.078644
+CUST00576,Tanmayi,Babu,customer00576@example.com,6661554164,Kolkata,Meghalaya,India,450232,VIP,2026-05-14,2026-12-19T12:37:37.078644
+CUST00577,Aditya,Dave,customer00577@example.com,2700934596,Bangalore,Goa,India,251207,Premium,2024-10-31,2026-12-19T12:37:37.078644
+CUST00578,Damini,Raval,customer00578@example.com,4950050702,Jaipur,Madhya Pradesh,India,210531,Premium,2025-10-01,2026-12-19T12:37:37.078644
+CUST00579,Dominic,Chowdhury,customer00579@example.com,7687290477,Pune,Sikkim,India,917793,VIP,2024-07-01,2026-12-19T12:37:37.078644
+CUST00580,Theodore,Varma,customer00580@example.com,2311649133,Ahmedabad,Karnataka,India,988942,VIP,2025-05-11,2026-12-19T12:37:37.078644
+CUST00581,Pahal,Prasad,customer00581@example.com,9060320203,Hyderabad,Andhra Pradesh,India,753967,VIP,2024-11-16,2026-12-19T12:37:37.078644
+CUST00582,Sudiksha,Lall,customer00582@example.com,1485524578,Bangalore,Tripura,India,156082,Regular,2024-05-13,2026-12-19T12:37:37.078644
+CUST00583,Utkarsh,Shankar,customer00583@example.com,1842547681,Delhi,Uttarakhand,India,230358,Regular,2026-07-09,2026-12-19T12:37:37.078644
+CUST00584,Max,Wali,customer00584@example.com,8583825212,Bangalore,Nagaland,India,340646,Premium,2026-03-08,2026-12-19T12:37:37.078644
+CUST00585,Oviya,Soni,customer00585@example.com,5240148439,Bangalore,Tripura,India,227236,VIP,2024-08-22,2026-12-19T12:37:37.078644
+CUST00586,Oni,Raman,customer00586@example.com,3513426192,Bangalore,Sikkim,India,501848,Premium,2024-05-26,2026-12-19T12:37:37.078644
+CUST00587,Urishilla,Kata,customer00587@example.com,4189721540,Chennai,Rajasthan,India,692743,VIP,2026-03-10,2026-12-19T12:37:37.078644
+CUST00588,Harshil,Chakrabarti,customer00588@example.com,3766014448,Delhi,Kerala,India,017397,Regular,2024-11-26,2026-12-19T12:37:37.078644
+CUST00589,Radha,Lata,customer00589@example.com,7899698609,Hyderabad,Odisha,India,135996,Premium,2025-08-21,2026-12-19T12:37:37.078644
+CUST00590,Balveer,Palan,customer00590@example.com,7980660392,Hyderabad,Jharkhand,India,074555,Premium,2025-01-08,2026-12-19T12:37:37.078644
+CUST00591,Aradhana,Sehgal,customer00591@example.com,5742388565,Pune,Karnataka,India,983541,Premium,2024-05-07,2026-12-19T12:37:37.078644
+CUST00592,Nidra,Munshi,customer00592@example.com,2634755752,Kolkata,Bihar,India,948848,Regular,2026-04-03,2026-12-19T12:37:37.078644
+CUST00593,Pranav,Rao,customer00593@example.com,3119642585,Mumbai,Bihar,India,991537,VIP,2024-02-20,2026-12-19T12:37:37.078644
+CUST00594,Yatan,Dubey,customer00594@example.com,0733337320,Kolkata,West Bengal,India,768893,VIP,2025-09-19,2026-12-19T12:37:37.078644
+CUST00595,Quincy,Venkataraman,customer00595@example.com,9645465535,Chennai,Tamil Nadu,India,538921,Regular,2026-02-14,2026-12-19T12:37:37.078644
+CUST00596,Vamakshi,Wason,customer00596@example.com,1935837490,Chennai,Meghalaya,India,120878,Regular,2026-09-24,2026-12-19T12:37:37.078644
+CUST00597,Dakshesh,Palan,customer00597@example.com,2151494097,Kochi,Gujarat,India,484539,Premium,2026-02-15,2026-12-19T12:37:37.078644
+CUST00598,Niharika,Dhawan,customer00598@example.com,0905911918,Kochi,Haryana,India,207151,VIP,2024-05-13,2026-12-19T12:37:37.078644
+CUST00599,Netra,Ram,customer00599@example.com,6725214526,Mumbai,Goa,India,633515,Premium,2025-11-19,2026-12-19T12:37:37.078644
+CUST00600,Girindra,Viswanathan,customer00600@example.com,0908051208,Kochi,Madhya Pradesh,India,099512,Regular,2024-10-06,2026-12-19T12:37:37.078644
+CUST00601,Wishi,Gopal,customer00601@example.com,5129592728,Mumbai,Punjab,India,814415,Premium,2026-11-14,2026-12-19T12:37:37.078644
+CUST00602,Pranit,Vasa,customer00602@example.com,1739295786,Delhi,Assam,India,352373,Premium,2025-09-07,2026-12-19T12:37:37.078644
+CUST00603,Benjamin,Parmar,customer00603@example.com,7918158998,Delhi,Rajasthan,India,452734,VIP,2026-08-17,2026-12-19T12:37:37.078644
+CUST00604,Pooja,Raval,customer00604@example.com,6170715879,Hyderabad,Uttar Pradesh,India,080314,Premium,2026-06-18,2026-12-19T12:37:37.078644
+CUST00605,Oscar,Murthy,customer00605@example.com,8004635806,Delhi,Mizoram,India,031723,VIP,2025-04-29,2026-12-19T12:37:37.078644
+CUST00606,Elijah,Jani,customer00606@example.com,3990063140,Jaipur,Madhya Pradesh,India,560229,Regular,2025-01-04,2026-12-19T12:37:37.078644
+CUST00607,Aarna,Sami,customer00607@example.com,3460666437,Bangalore,Rajasthan,India,072311,Premium,2024-06-15,2026-12-19T12:37:37.078644
+CUST00608,Nathan,Suresh,customer00608@example.com,2852464844,Pune,Tripura,India,631873,VIP,2024-07-03,2026-12-19T12:37:37.078644
+CUST00609,Zarna,Banik,customer00609@example.com,7113062113,Delhi,Manipur,India,790833,VIP,2025-04-25,2026-12-19T12:37:37.078644
+CUST00610,Caleb,Atwal,customer00610@example.com,5425730662,Kolkata,Haryana,India,357071,VIP,2025-01-03,2026-12-19T12:37:37.078644
+CUST00611,Bhavna,Dyal,customer00611@example.com,8501168809,Delhi,Arunachal Pradesh,India,130609,Premium,2024-03-18,2026-12-19T12:37:37.078644
+CUST00612,Lila,Dar,customer00612@example.com,0981079649,Delhi,Sikkim,India,945772,Regular,2025-11-23,2026-12-19T12:37:37.078644
+CUST00613,Jagvi,Kapur,customer00613@example.com,4264250642,Kolkata,Tamil Nadu,India,625366,Premium,2025-09-27,2026-12-19T12:37:37.078644
+CUST00614,Triveni,Sethi,customer00614@example.com,6755562833,Bangalore,Gujarat,India,786543,Regular,2025-08-20,2026-12-19T12:37:37.078644
+CUST00615,Lohit,Singhal,customer00615@example.com,8749603358,Kolkata,Maharashtra,India,703692,VIP,2025-02-15,2026-12-19T12:37:37.078644
+CUST00616,Nachiket,Ratti,customer00616@example.com,2657327599,Pune,Uttar Pradesh,India,100051,VIP,2025-04-18,2026-12-19T12:37:37.078644
+CUST00617,Ishanvi,Jain,customer00617@example.com,3415959775,Delhi,Bihar,India,226189,VIP,2025-09-15,2026-12-19T12:37:37.078644
+CUST00618,Nathan,Singh,customer00618@example.com,3127102676,Delhi,Odisha,India,799270,Regular,2026-01-20,2026-12-19T12:37:37.078644
+CUST00619,Hemangini,Nori,customer00619@example.com,5122946213,Kolkata,Kerala,India,099625,Premium,2025-01-14,2026-12-19T12:37:37.094401
+CUST00620,Rehaan,Varghese,customer00620@example.com,8075203447,Hyderabad,Himachal Pradesh,India,158029,VIP,2024-01-04,2026-12-19T12:37:37.094401
+CUST00621,Anirudh,Mittal,customer00621@example.com,3766046558,Hyderabad,Chhattisgarh,India,483744,VIP,2024-04-26,2026-12-19T12:37:37.094401
+CUST00622,Shivani,Chad,customer00622@example.com,8102131251,Ahmedabad,Tripura,India,100591,Premium,2024-08-17,2026-12-19T12:37:37.094401
+CUST00623,Triveni,Narayanan,customer00623@example.com,9102312110,Mumbai,Arunachal Pradesh,India,658373,VIP,2026-01-26,2026-12-19T12:37:37.094401
+CUST00624,Quincy,Singh,customer00624@example.com,9072801234,Pune,Gujarat,India,132532,Regular,2025-08-23,2026-12-19T12:37:37.094401
+CUST00625,Chaman,Sachar,customer00625@example.com,3645380442,Mumbai,Meghalaya,India,096170,VIP,2026-10-31,2026-12-19T12:37:37.094401
+CUST00626,Gaurang,Nagar,customer00626@example.com,9194575757,Delhi,Nagaland,India,392056,VIP,2025-12-10,2026-12-19T12:37:37.094401
+CUST00627,Triya,Nair,customer00627@example.com,7772266025,Chennai,Kerala,India,622923,VIP,2024-05-14,2026-12-19T12:37:37.094401
+CUST00628,Amol,Raman,customer00628@example.com,2453076248,Bangalore,Meghalaya,India,662705,VIP,2024-05-31,2026-12-19T12:37:37.094401
+CUST00629,Ekalinga,Naik,customer00629@example.com,9423873670,Hyderabad,Rajasthan,India,969192,Premium,2026-03-20,2026-12-19T12:37:37.094401
+CUST00630,Baghyawati,Om,customer00630@example.com,2597107563,Ahmedabad,West Bengal,India,748595,Regular,2024-10-15,2026-12-19T12:37:37.094401
+CUST00631,Joshua,Nagy,customer00631@example.com,9933797058,Kochi,Punjab,India,187794,Premium,2024-03-31,2026-12-19T12:37:37.094401
+CUST00632,Shivani,Ramachandran,customer00632@example.com,4250733055,Chennai,Chhattisgarh,India,575983,Regular,2026-09-17,2026-12-19T12:37:37.094401
+CUST00633,Raghav,Dara,customer00633@example.com,0388436604,Delhi,Jharkhand,India,061572,Premium,2025-11-11,2026-12-19T12:37:37.094401
+CUST00634,Lavanya,Dugar,customer00634@example.com,5147439742,Kolkata,Andhra Pradesh,India,058752,Regular,2025-04-21,2026-12-19T12:37:37.094401
+CUST00635,Keya,Bal,customer00635@example.com,5625904599,Mumbai,Telangana,India,711221,Regular,2026-03-10,2026-12-19T12:37:37.094401
+CUST00636,Nihal,Keer,customer00636@example.com,5551651768,Jaipur,Rajasthan,India,281372,Premium,2024-06-15,2026-12-19T12:37:37.094401
+CUST00637,Advika,Karan,customer00637@example.com,0800370033,Jaipur,Karnataka,India,660847,VIP,2024-01-24,2026-12-19T12:37:37.094401
+CUST00638,Oeshi,Bir,customer00638@example.com,3903397051,Delhi,Uttarakhand,India,632809,Regular,2025-02-28,2026-12-19T12:37:37.094401
+CUST00639,Amaira,Prasad,customer00639@example.com,2394535461,Delhi,Manipur,India,321061,Premium,2024-11-02,2026-12-19T12:37:37.094401
+CUST00640,Ryan,Misra,customer00640@example.com,9457039438,Delhi,Gujarat,India,537657,VIP,2025-08-17,2026-12-19T12:37:37.094401
+CUST00641,Noah,Swamy,customer00641@example.com,8943191009,Pune,Andhra Pradesh,India,769210,Regular,2025-07-12,2026-12-19T12:37:37.094401
+CUST00642,Tanveer,Halder,customer00642@example.com,5146040142,Ahmedabad,Bihar,India,720113,Regular,2025-11-25,2026-12-19T12:37:37.094401
+CUST00643,Anjali,Madan,customer00643@example.com,9712316600,Chennai,Maharashtra,India,090144,Regular,2026-01-01,2026-12-19T12:37:37.094401
+CUST00644,Samaksh,Loke,customer00644@example.com,4337009687,Kolkata,Kerala,India,957782,VIP,2025-07-20,2026-12-19T12:37:37.094401
+CUST00645,Kamya,Zachariah,customer00645@example.com,5562965754,Pune,Maharashtra,India,619425,Regular,2025-06-28,2026-12-19T12:37:37.094401
+CUST00646,Unnati,Seshadri,customer00646@example.com,0582958292,Kolkata,Uttarakhand,India,188081,Regular,2026-05-30,2026-12-19T12:37:37.094401
+CUST00647,Aayush,Kumar,customer00647@example.com,3571558686,Delhi,Telangana,India,137230,VIP,2026-02-09,2026-12-19T12:37:37.094401
+CUST00648,Hritik,Tandon,customer00648@example.com,1436438130,Bangalore,Bihar,India,211471,Premium,2025-10-04,2026-12-19T12:37:37.094401
+CUST00649,Ishita,Rau,customer00649@example.com,9456534699,Pune,Arunachal Pradesh,India,075504,VIP,2025-12-23,2026-12-19T12:37:37.094401
+CUST00650,Leela,Yohannan,customer00650@example.com,6995706071,Delhi,Assam,India,317653,VIP,2026-07-13,2026-12-19T12:37:37.094401
+CUST00651,Upasna,Banerjee,customer00651@example.com,4873961029,Kolkata,Assam,India,749680,VIP,2025-01-15,2026-12-19T12:37:37.094401
+CUST00652,Jacob,Varughese,customer00652@example.com,2742049561,Pune,Meghalaya,India,306260,Regular,2025-04-01,2026-12-19T12:37:37.094401
+CUST00653,Qadim,Kapoor,customer00653@example.com,9737112229,Mumbai,Meghalaya,India,608581,Premium,2025-09-29,2026-12-19T12:37:37.094401
+CUST00654,Urvi,Bandi,customer00654@example.com,6861114576,Hyderabad,Bihar,India,219237,VIP,2026-10-09,2026-12-19T12:37:37.094401
+CUST00655,Kashvi,Lall,customer00655@example.com,1296180332,Jaipur,Andhra Pradesh,India,080184,Premium,2026-06-15,2026-12-19T12:37:37.094401
+CUST00656,Aditya,Mitter,customer00656@example.com,5373377731,Kochi,Rajasthan,India,228217,Regular,2026-02-23,2026-12-19T12:37:37.094401
+CUST00657,Elijah,Gala,customer00657@example.com,6534606056,Bangalore,Madhya Pradesh,India,932798,VIP,2025-09-10,2026-12-19T12:37:37.094401
+CUST00658,Nakul,Khurana,customer00658@example.com,7169061812,Ahmedabad,Madhya Pradesh,India,754895,VIP,2025-04-10,2026-12-19T12:37:37.094401
+CUST00659,Upma,Vaidya,customer00659@example.com,6989992751,Delhi,Mizoram,India,444498,VIP,2024-12-06,2026-12-19T12:37:37.094401
+CUST00660,Dhriti,Naik,customer00660@example.com,9354358644,Kolkata,Tripura,India,435885,Regular,2024-10-31,2026-12-19T12:37:37.094401
+CUST00661,Turvi,Venkatesh,customer00661@example.com,1433952753,Chennai,Odisha,India,852491,Regular,2025-01-14,2026-12-19T12:37:37.094401
+CUST00662,Jeet,Puri,customer00662@example.com,0134778948,Hyderabad,Himachal Pradesh,India,679176,Premium,2025-08-11,2026-12-19T12:37:37.094401
+CUST00663,Dhriti,Dar,customer00663@example.com,2150014188,Ahmedabad,Telangana,India,309001,Regular,2025-05-26,2026-12-19T12:37:37.094401
+CUST00664,Aradhana,Mane,customer00664@example.com,3339994853,Bangalore,Odisha,India,326389,Regular,2024-01-15,2026-12-19T12:37:37.094401
+CUST00665,Naveen,Chand,customer00665@example.com,7113633792,Jaipur,Bihar,India,346996,Regular,2025-11-11,2026-12-19T12:37:37.094401
+CUST00666,Tanay,Kata,customer00666@example.com,1677269608,Kolkata,Maharashtra,India,507896,Premium,2025-11-04,2026-12-19T12:37:37.094401
+CUST00667,Samesh,Pradhan,customer00667@example.com,1962633556,Pune,Haryana,India,970931,VIP,2025-11-20,2026-12-19T12:37:37.094401
+CUST00668,Anthony,Ramachandran,customer00668@example.com,5607676164,Jaipur,Kerala,India,722398,Premium,2026-07-06,2026-12-19T12:37:37.094401
+CUST00669,Rohan,Bansal,customer00669@example.com,5031219804,Kochi,Manipur,India,426423,VIP,2025-09-15,2026-12-19T12:37:37.094401
+CUST00670,Devika,Ganesan,customer00670@example.com,3190924876,Chennai,Uttar Pradesh,India,911142,Premium,2026-03-27,2026-12-19T12:37:37.094401
+CUST00671,Jeet,Shere,customer00671@example.com,2282305248,Bangalore,Arunachal Pradesh,India,220722,Premium,2024-12-28,2026-12-19T12:37:37.094401
+CUST00672,Jhalak,Mallick,customer00672@example.com,3721329016,Kochi,Manipur,India,688687,Premium,2026-09-19,2026-12-19T12:37:37.094401
+CUST00673,Zinal,Pandya,customer00673@example.com,4862872031,Delhi,Bihar,India,664505,Regular,2026-01-13,2026-12-19T12:37:37.094401
+CUST00674,Rushil,Babu,customer00674@example.com,6279246320,Pune,Meghalaya,India,775372,Regular,2025-09-24,2026-12-19T12:37:37.094401
+CUST00675,Charan,Korpal,customer00675@example.com,1450576619,Ahmedabad,Nagaland,India,071553,Premium,2025-04-14,2026-12-19T12:37:37.094401
+CUST00676,Yashawini,Gandhi,customer00676@example.com,1284008385,Mumbai,Karnataka,India,595450,Premium,2026-03-01,2026-12-19T12:37:37.094401
+CUST00677,Jatin,Sarma,customer00677@example.com,6808981265,Bangalore,Chhattisgarh,India,196463,VIP,2024-02-22,2026-12-19T12:37:37.094401
+CUST00678,Chaitanya,Mitter,customer00678@example.com,2369362689,Pune,Assam,India,047137,VIP,2024-09-01,2026-12-19T12:37:37.094401
+CUST00679,Wakeeta,Comar,customer00679@example.com,7595749885,Pune,Sikkim,India,933067,Regular,2025-02-13,2026-12-19T12:37:37.094401
+CUST00680,Falguni,Upadhyay,customer00680@example.com,7609441283,Kolkata,Chhattisgarh,India,885666,Premium,2026-05-17,2026-12-19T12:37:37.094401
+CUST00681,Garima,Mistry,customer00681@example.com,3297150666,Mumbai,Andhra Pradesh,India,514377,Regular,2025-08-25,2026-12-19T12:37:37.094401
+CUST00682,Tanish,Ravi,customer00682@example.com,3439252959,Ahmedabad,Assam,India,028671,Regular,2026-09-20,2026-12-19T12:37:37.094401
+CUST00683,Max,Behl,customer00683@example.com,7202455910,Mumbai,Bihar,India,910903,VIP,2024-09-07,2026-12-19T12:37:37.094401
+CUST00684,Mahika,Swaminathan,customer00684@example.com,4949819421,Kochi,Goa,India,793406,Regular,2025-05-28,2026-12-19T12:37:37.094401
+CUST00685,Nicholas,Solanki,customer00685@example.com,5844663453,Hyderabad,Tamil Nadu,India,010912,Premium,2024-06-03,2026-12-19T12:37:37.094401
+CUST00686,Saumya,Date,customer00686@example.com,1455937661,Mumbai,Tamil Nadu,India,705263,Regular,2025-06-07,2026-12-19T12:37:37.094401
+CUST00687,Dominic,Bawa,customer00687@example.com,4627765725,Kochi,West Bengal,India,024617,Regular,2025-05-21,2026-12-19T12:37:37.094401
+CUST00688,Manbir,Basak,customer00688@example.com,3897432600,Bangalore,Kerala,India,017833,VIP,2024-08-04,2026-12-19T12:37:37.094401
+CUST00689,Gaurangi,Tiwari,customer00689@example.com,8689993607,Mumbai,Nagaland,India,045069,VIP,2026-08-19,2026-12-19T12:37:37.094401
+CUST00690,Dev,Som,customer00690@example.com,7993593744,Mumbai,Himachal Pradesh,India,408303,Regular,2025-11-15,2026-12-19T12:37:37.094401
+CUST00691,William,Ranganathan,customer00691@example.com,6014886084,Pune,Odisha,India,884136,Regular,2026-05-08,2026-12-19T12:37:37.094401
+CUST00692,Falguni,Goel,customer00692@example.com,0615370124,Kochi,Maharashtra,India,632514,Regular,2025-04-12,2026-12-19T12:37:37.094401
+CUST00693,Ekapad,Bose,customer00693@example.com,1031421751,Delhi,Mizoram,India,794151,Regular,2025-06-19,2026-12-19T12:37:37.094401
+CUST00694,Patrick,Rama,customer00694@example.com,8409112252,Chennai,Meghalaya,India,056618,VIP,2025-09-04,2026-12-19T12:37:37.094401
+CUST00695,Simon,Ganesh,customer00695@example.com,9791378765,Delhi,Arunachal Pradesh,India,309505,Regular,2026-09-21,2026-12-19T12:37:37.094401
+CUST00696,Hamsini,Sagar,customer00696@example.com,5712198819,Bangalore,Nagaland,India,190534,VIP,2026-04-01,2026-12-19T12:37:37.094401
+CUST00697,Pavani,Memon,customer00697@example.com,1042462456,Hyderabad,Assam,India,446004,Regular,2025-05-11,2026-12-19T12:37:37.094401
+CUST00698,Qasim,Chander,customer00698@example.com,8991511455,Hyderabad,Gujarat,India,304488,Premium,2024-04-20,2026-12-19T12:37:37.100053
+CUST00699,Chameli,Mishra,customer00699@example.com,6046154021,Mumbai,Bihar,India,075681,VIP,2025-02-01,2026-12-19T12:37:37.100053
+CUST00700,Nathan,Kota,customer00700@example.com,5229107322,Pune,Andhra Pradesh,India,937830,Regular,2025-10-16,2026-12-19T12:37:37.100053
+CUST00701,Siddharth,Rama,customer00701@example.com,8452696944,Chennai,Tamil Nadu,India,497016,Premium,2026-06-23,2026-12-19T12:37:37.100053
+CUST00702,Rayaan,Kulkarni,customer00702@example.com,9291320330,Hyderabad,Gujarat,India,190310,Regular,2025-09-21,2026-12-19T12:37:37.100053
+CUST00703,Hredhaan,Om,customer00703@example.com,7221556684,Kolkata,Gujarat,India,533774,VIP,2025-10-28,2026-12-19T12:37:37.100053
+CUST00704,Chandran,Krishnan,customer00704@example.com,6720078436,Bangalore,Jharkhand,India,260781,VIP,2026-06-17,2026-12-19T12:37:37.100053
+CUST00705,Suhani,Pall,customer00705@example.com,3734764273,Bangalore,Tripura,India,763882,Premium,2024-06-06,2026-12-19T12:37:37.100053
+CUST00706,Amrita,Prabhakar,customer00706@example.com,1484601913,Ahmedabad,Tripura,India,780205,Premium,2026-04-27,2026-12-19T12:37:37.100053
+CUST00707,Oni,Om,customer00707@example.com,7321464493,Jaipur,Odisha,India,167933,VIP,2025-05-06,2026-12-19T12:37:37.100053
+CUST00708,Chakradev,Nayar,customer00708@example.com,7385736801,Bangalore,Haryana,India,037681,Premium,2024-05-26,2026-12-19T12:37:37.100053
+CUST00709,Ridhi,Deshmukh,customer00709@example.com,3351040961,Jaipur,Gujarat,India,539114,Regular,2026-07-05,2026-12-19T12:37:37.100053
+CUST00710,Wridesh,Basu,customer00710@example.com,4820736511,Kochi,Odisha,India,065578,Regular,2024-08-30,2026-12-19T12:37:37.100053
+CUST00711,Avi,Chatterjee,customer00711@example.com,4322302333,Jaipur,Arunachal Pradesh,India,392013,Premium,2025-07-10,2026-12-19T12:37:37.100053
+CUST00712,Chandani,Sankaran,customer00712@example.com,1276025082,Ahmedabad,Tripura,India,312616,VIP,2024-12-09,2026-12-19T12:37:37.100053
+CUST00713,Ojas,Lata,customer00713@example.com,7298937629,Hyderabad,Himachal Pradesh,India,036468,Regular,2025-12-10,2026-12-19T12:37:37.100053
+CUST00714,Gavin,D’Alia,customer00714@example.com,0381876920,Ahmedabad,Haryana,India,308981,Premium,2024-12-28,2026-12-19T12:37:37.100053
+CUST00715,Fiyaz,Nori,customer00715@example.com,4458220673,Kolkata,Mizoram,India,971681,VIP,2025-05-01,2026-12-19T12:37:37.100053
+CUST00716,Triveni,Gala,customer00716@example.com,5000000152,Bangalore,Tamil Nadu,India,717850,Premium,2026-08-24,2026-12-19T12:37:37.100053
+CUST00717,Atharv,Doctor,customer00717@example.com,5618444218,Ahmedabad,Nagaland,India,478122,Regular,2025-03-11,2026-12-19T12:37:37.100053
+CUST00718,Yachana,Basak,customer00718@example.com,6708670090,Bangalore,Madhya Pradesh,India,515848,Premium,2024-08-07,2026-12-19T12:37:37.100053
+CUST00719,Nidhi,Purohit,customer00719@example.com,3624835505,Kochi,Madhya Pradesh,India,807063,Regular,2024-12-26,2026-12-19T12:37:37.100053
+CUST00720,Nirja,Sharma,customer00720@example.com,0982210401,Bangalore,Bihar,India,442877,Regular,2025-01-08,2026-12-19T12:37:37.100053
+CUST00721,Zaitra,Hari,customer00721@example.com,3816432126,Delhi,Mizoram,India,642036,VIP,2024-07-08,2026-12-19T12:37:37.100053
+CUST00722,Jyoti,Wadhwa,customer00722@example.com,3144170646,Kochi,Tripura,India,026355,VIP,2026-04-11,2026-12-19T12:37:37.100053
+CUST00723,Rachit,Memon,customer00723@example.com,0176464489,Pune,Tripura,India,153888,Premium,2024-09-21,2026-12-19T12:37:37.100053
+CUST00724,Anya,Narula,customer00724@example.com,7905040433,Kochi,Gujarat,India,951632,VIP,2024-05-25,2026-12-19T12:37:37.100053
+CUST00725,Gautam,Chandra,customer00725@example.com,8718093391,Delhi,Chhattisgarh,India,530601,Premium,2024-04-27,2026-12-19T12:37:37.100053
+CUST00726,Yashasvi,Taneja,customer00726@example.com,6178688002,Jaipur,Odisha,India,561829,VIP,2026-03-11,2026-12-19T12:37:37.100053
+CUST00727,Agastya,Konda,customer00727@example.com,5774491609,Kolkata,Punjab,India,201491,Regular,2024-06-27,2026-12-19T12:37:37.100053
+CUST00728,Bhavini,Chopra,customer00728@example.com,3368750926,Bangalore,Gujarat,India,137455,VIP,2025-09-28,2026-12-19T12:37:37.100053
+CUST00729,Faraj,Chanda,customer00729@example.com,0428860505,Jaipur,Maharashtra,India,081126,VIP,2024-01-15,2026-12-19T12:37:37.100053
+CUST00730,Brijesh,Hans,customer00730@example.com,8356691062,Mumbai,Telangana,India,123455,Premium,2024-03-08,2026-12-19T12:37:37.100053
+CUST00731,Qushi,Upadhyay,customer00731@example.com,6917768293,Ahmedabad,Telangana,India,134808,Regular,2025-11-13,2026-12-19T12:37:37.100053
+CUST00732,Rishi,Oommen,customer00732@example.com,3788260335,Kolkata,Bihar,India,709085,Premium,2026-05-13,2026-12-19T12:37:37.100053
+CUST00733,Dhruv,Mann,customer00733@example.com,9207492699,Ahmedabad,Odisha,India,489971,Premium,2026-03-09,2026-12-19T12:37:37.100053
+CUST00734,Chakrika,Dhillon,customer00734@example.com,9693259140,Kolkata,Punjab,India,231234,VIP,2024-07-25,2026-12-19T12:37:37.100053
+CUST00735,Qushi,Raval,customer00735@example.com,6908726176,Bangalore,Telangana,India,483893,Premium,2025-05-08,2026-12-19T12:37:37.100053
+CUST00736,Janaki,Kohli,customer00736@example.com,8040561299,Kolkata,Nagaland,India,695826,Premium,2026-10-10,2026-12-19T12:37:37.100053
+CUST00737,Amaira,Chander,customer00737@example.com,9656130876,Delhi,Uttar Pradesh,India,951434,Premium,2025-08-29,2026-12-19T12:37:37.100053
+CUST00738,Manthan,Khosla,customer00738@example.com,8400273008,Chennai,Madhya Pradesh,India,016831,VIP,2024-04-23,2026-12-19T12:37:37.100053
+CUST00739,Reyansh,Natt,customer00739@example.com,0168094149,Ahmedabad,Manipur,India,283976,Regular,2026-08-18,2026-12-19T12:37:37.100053
+CUST00740,Maanas,Bedi,customer00740@example.com,3440777946,Bangalore,Chhattisgarh,India,629250,Regular,2026-04-29,2026-12-19T12:37:37.100053
+CUST00741,George,Swamy,customer00741@example.com,6029914068,Bangalore,Gujarat,India,373125,Premium,2025-06-26,2026-12-19T12:37:37.100053
+CUST00742,Onveer,Jain,customer00742@example.com,6178170321,Bangalore,Andhra Pradesh,India,136385,VIP,2024-07-11,2026-12-19T12:37:37.100053
+CUST00743,Unni,Tandon,customer00743@example.com,6133718444,Pune,West Bengal,India,026480,Regular,2024-05-13,2026-12-19T12:37:37.100053
+CUST00744,Raagini,Majumdar,customer00744@example.com,0373416781,Jaipur,Sikkim,India,210217,Regular,2026-06-20,2026-12-19T12:37:37.100053
+CUST00745,Qabil,Chaudry,customer00745@example.com,4862985797,Kochi,West Bengal,India,182856,VIP,2024-02-02,2026-12-19T12:37:37.100053
+CUST00746,Hamsini,Karnik,customer00746@example.com,0798661770,Jaipur,Madhya Pradesh,India,050682,Premium,2024-04-28,2026-12-19T12:37:37.100053
+CUST00747,Onveer,Gole,customer00747@example.com,5521650587,Bangalore,Odisha,India,182192,Premium,2025-05-10,2026-12-19T12:37:37.100053
+CUST00748,Mitali,Shan,customer00748@example.com,8984369984,Pune,Chhattisgarh,India,509386,VIP,2026-07-05,2026-12-19T12:37:37.100053
+CUST00749,Zashil,Tripathi,customer00749@example.com,2495988114,Kolkata,Mizoram,India,071523,VIP,2026-04-12,2026-12-19T12:37:37.100053
+CUST00750,Neelima,Sem,customer00750@example.com,7382097461,Hyderabad,Meghalaya,India,682996,Premium,2026-02-11,2026-12-19T12:37:37.100053
+CUST00751,Widisha,Dube,customer00751@example.com,5893708580,Kochi,Kerala,India,405669,Premium,2025-05-17,2026-12-19T12:37:37.100053
+CUST00752,Tanmayi,Barad,customer00752@example.com,1248255442,Pune,Odisha,India,325942,Regular,2026-09-05,2026-12-19T12:37:37.100053
+CUST00753,Yatin,Deol,customer00753@example.com,6338915624,Kochi,Nagaland,India,725629,VIP,2024-09-10,2026-12-19T12:37:37.100053
+CUST00754,Netra,Kant,customer00754@example.com,5895138186,Mumbai,Rajasthan,India,846850,Regular,2026-07-23,2026-12-19T12:37:37.100053
+CUST00755,Ekani,Sura,customer00755@example.com,4303491891,Ahmedabad,Meghalaya,India,038593,Regular,2025-02-09,2026-12-19T12:37:37.100053
+CUST00756,Baljiwan,Chadha,customer00756@example.com,3641547155,Bangalore,Telangana,India,593678,Premium,2024-05-18,2026-12-19T12:37:37.100053
+CUST00757,Wazir,Sandhu,customer00757@example.com,5009421410,Jaipur,Madhya Pradesh,India,987809,Premium,2024-07-10,2026-12-19T12:37:37.100053
+CUST00758,Vanya,Ahuja,customer00758@example.com,5238885622,Bangalore,Maharashtra,India,598678,Premium,2025-11-04,2026-12-19T12:37:37.100053
+CUST00759,Ati,Misra,customer00759@example.com,2758548596,Kochi,Jharkhand,India,824911,Regular,2025-10-14,2026-12-19T12:37:37.100053
+CUST00760,Gaurangi,Bal,customer00760@example.com,0002453931,Kolkata,Uttar Pradesh,India,513055,VIP,2026-01-03,2026-12-19T12:37:37.100053
+CUST00761,Bahadurjit,Vig,customer00761@example.com,6821444889,Kochi,Punjab,India,273677,VIP,2025-03-17,2026-12-19T12:37:37.100053
+CUST00762,Odika,Doctor,customer00762@example.com,2582543183,Jaipur,Telangana,India,312392,Regular,2026-09-16,2026-12-19T12:37:37.100053
+CUST00763,Abhimanyu,Mody,customer00763@example.com,0601836472,Kochi,Kerala,India,827681,VIP,2026-10-17,2026-12-19T12:37:37.100053
+CUST00764,Tamanna,Goel,customer00764@example.com,5775458472,Delhi,Arunachal Pradesh,India,291876,Regular,2026-10-05,2026-12-19T12:37:37.100053
+CUST00765,Wridesh,Chaudry,customer00765@example.com,0827172173,Chennai,Odisha,India,052229,Premium,2026-05-17,2026-12-19T12:37:37.100053
+CUST00766,Tanish,Sabharwal,customer00766@example.com,1659143882,Delhi,Rajasthan,India,398358,Premium,2025-04-10,2026-12-19T12:37:37.100053
+CUST00767,Amara,Sahni,customer00767@example.com,7773264309,Pune,Odisha,India,912799,Regular,2025-10-30,2026-12-19T12:37:37.100053
+CUST00768,Aarnav,Grover,customer00768@example.com,7120539787,Chennai,Tamil Nadu,India,298832,Regular,2024-08-06,2026-12-19T12:37:37.100053
+CUST00769,Ayaan,Chaudhari,customer00769@example.com,5608320048,Kochi,Mizoram,India,535852,VIP,2024-12-20,2026-12-19T12:37:37.100053
+CUST00770,Meera,Bhat,customer00770@example.com,3044361995,Kolkata,Kerala,India,391029,Regular,2024-09-04,2026-12-19T12:37:37.100053
+CUST00771,Ijaya,Bajwa,customer00771@example.com,4374830930,Chennai,Assam,India,971912,VIP,2025-08-27,2026-12-19T12:37:37.100053
+CUST00772,Chanakya,Dora,customer00772@example.com,1321767201,Hyderabad,Bihar,India,612201,Regular,2026-08-04,2026-12-19T12:37:37.100053
+CUST00773,Azad,Sekhon,customer00773@example.com,5873393049,Jaipur,Karnataka,India,802748,Regular,2024-05-27,2026-12-19T12:37:37.100053
+CUST00774,Mason,Manda,customer00774@example.com,1140868250,Kolkata,Chhattisgarh,India,620935,Premium,2025-06-14,2026-12-19T12:37:37.100053
+CUST00775,Lajita,Bhatti,customer00775@example.com,3995297013,Ahmedabad,Himachal Pradesh,India,658585,Premium,2025-08-11,2026-12-19T12:37:37.100053
+CUST00776,Damyanti,De,customer00776@example.com,0412027061,Chennai,Meghalaya,India,874029,Premium,2026-08-07,2026-12-19T12:37:37.100053
+CUST00777,Darsh,Savant,customer00777@example.com,6690632248,Delhi,Himachal Pradesh,India,034030,VIP,2024-06-29,2026-12-19T12:37:37.100053
+CUST00778,Anay,Patil,customer00778@example.com,7975649157,Pune,Jharkhand,India,234712,VIP,2025-01-12,2026-12-19T12:37:37.100053
+CUST00779,Triya,Saraf,customer00779@example.com,1080181030,Kochi,Bihar,India,641726,Regular,2026-02-28,2026-12-19T12:37:37.100053
+CUST00780,Brijesh,Arya,customer00780@example.com,5712901507,Hyderabad,Arunachal Pradesh,India,713073,Regular,2025-05-17,2026-12-19T12:37:37.100053
+CUST00781,Fariq,Batta,customer00781@example.com,5847436213,Chennai,Maharashtra,India,588576,VIP,2025-10-16,2026-12-19T12:37:37.100053
+CUST00782,Zehaan,Taneja,customer00782@example.com,3180533962,Hyderabad,Madhya Pradesh,India,215918,VIP,2024-12-26,2026-12-19T12:37:37.100053
+CUST00783,Lakshit,Soman,customer00783@example.com,0046661459,Bangalore,Arunachal Pradesh,India,977140,Premium,2024-01-18,2026-12-19T12:37:37.100053
+CUST00784,Adweta,Keer,customer00784@example.com,9490531520,Ahmedabad,Mizoram,India,949769,VIP,2026-03-20,2026-12-19T12:37:37.100053
+CUST00785,Waida,Kapur,customer00785@example.com,3797166984,Kolkata,Bihar,India,374077,Premium,2026-05-24,2026-12-19T12:37:37.100053
+CUST00786,Amaira,Kothari,customer00786@example.com,2562389949,Kochi,Manipur,India,142620,Premium,2024-11-15,2026-12-19T12:37:37.100053
+CUST00787,Unni,Behl,customer00787@example.com,8211602041,Kolkata,Kerala,India,211708,Premium,2026-02-08,2026-12-19T12:37:37.100053
+CUST00788,Bimala,Trivedi,customer00788@example.com,1864482217,Mumbai,Telangana,India,978570,VIP,2026-04-04,2026-12-19T12:37:37.100053
+CUST00789,Orinder,Bhatia,customer00789@example.com,4806757123,Bangalore,Jharkhand,India,112879,Premium,2025-02-11,2026-12-19T12:37:37.100053
+CUST00790,Noah,Sampath,customer00790@example.com,7697040953,Kolkata,Uttar Pradesh,India,156078,Regular,2026-09-11,2026-12-19T12:37:37.100053
+CUST00791,Yuvraj,Goel,customer00791@example.com,4883565179,Delhi,Rajasthan,India,964966,VIP,2026-04-16,2026-12-19T12:37:37.100053
+CUST00792,Yuvraj,Lanka,customer00792@example.com,0478421702,Kochi,Madhya Pradesh,India,259364,Premium,2026-04-09,2026-12-19T12:37:37.100053
+CUST00793,Jeremiah,Acharya,customer00793@example.com,4868839062,Jaipur,Chhattisgarh,India,991609,VIP,2024-03-26,2026-12-19T12:37:37.100053
+CUST00794,Gaurav,Mital,customer00794@example.com,3193592361,Delhi,Telangana,India,052304,Regular,2025-04-30,2026-12-19T12:37:37.100053
+CUST00795,Yasti,Chandra,customer00795@example.com,5025447241,Mumbai,Karnataka,India,344096,Premium,2025-09-03,2026-12-19T12:37:37.100053
+CUST00796,Dev,Singhal,customer00796@example.com,1824989808,Kochi,Manipur,India,141746,Regular,2026-03-01,2026-12-19T12:37:37.100053
+CUST00797,Henry,Kara,customer00797@example.com,9266486989,Hyderabad,Tamil Nadu,India,486941,Regular,2025-05-10,2026-12-19T12:37:37.100053
+CUST00798,Harini,Lal,customer00798@example.com,0119292075,Delhi,Kerala,India,171603,Regular,2026-07-01,2026-12-19T12:37:37.100053
+CUST00799,Megha,Johal,customer00799@example.com,5362189455,Chennai,Meghalaya,India,009942,Premium,2025-03-27,2026-12-19T12:37:37.100053
+CUST00800,Zashil,Gola,customer00800@example.com,4664896676,Delhi,Himachal Pradesh,India,045657,Premium,2025-11-06,2026-12-19T12:37:37.100053
+CUST00801,Harini,Yogi,customer00801@example.com,9745338906,Bangalore,Himachal Pradesh,India,622654,Regular,2024-03-12,2026-12-19T12:37:37.100053
+CUST00802,Ikbal,Ranganathan,customer00802@example.com,9953006221,Ahmedabad,Goa,India,677462,VIP,2025-04-22,2026-12-19T12:37:37.100053
+CUST00803,Ekalinga,Ramakrishnan,customer00803@example.com,1124115848,Kolkata,Andhra Pradesh,India,179867,Regular,2026-01-25,2026-12-19T12:37:37.100053
+CUST00804,Joshua,Hayre,customer00804@example.com,2995704726,Chennai,Assam,India,120384,Premium,2024-12-08,2026-12-19T12:37:37.100053
+CUST00805,Varenya,Oommen,customer00805@example.com,6596807852,Jaipur,Goa,India,218385,VIP,2025-01-15,2026-12-19T12:37:37.100053
+CUST00806,Janaki,Loyal,customer00806@example.com,0644547523,Mumbai,Gujarat,India,748979,VIP,2024-04-28,2026-12-19T12:37:37.100053
+CUST00807,Shravya,Sarma,customer00807@example.com,3342720388,Jaipur,Meghalaya,India,080196,VIP,2025-01-05,2026-12-19T12:37:37.100053
+CUST00808,Benjamin,Kumer,customer00808@example.com,3069358824,Pune,West Bengal,India,400181,Regular,2025-08-25,2026-12-19T12:37:37.100053
+CUST00809,Ridhi,Som,customer00809@example.com,8165244454,Kolkata,Uttarakhand,India,851799,VIP,2024-11-20,2026-12-19T12:37:37.100053
+CUST00810,Shravya,Chhabra,customer00810@example.com,5391287884,Hyderabad,Odisha,India,988290,Premium,2025-04-07,2026-12-19T12:37:37.100053
+CUST00811,Divya,Srivastava,customer00811@example.com,7147246301,Hyderabad,Tamil Nadu,India,242383,Premium,2026-06-26,2026-12-19T12:37:37.100053
+CUST00812,Shivani,Gaba,customer00812@example.com,3912187062,Bangalore,Mizoram,India,983221,Premium,2024-02-26,2026-12-19T12:37:37.100053
+CUST00813,Jackson,Aurora,customer00813@example.com,3200186766,Kochi,Mizoram,India,610814,Premium,2024-10-08,2026-12-19T12:37:37.100053
+CUST00814,Kashish,Rajagopal,customer00814@example.com,4038453198,Kochi,Maharashtra,India,354695,Premium,2026-11-03,2026-12-19T12:37:37.100053
+CUST00815,Guneet,Banerjee,customer00815@example.com,3076205459,Kolkata,Karnataka,India,066664,Premium,2024-05-09,2026-12-19T12:37:37.100053
+CUST00816,Ethan,Arya,customer00816@example.com,5411340785,Bangalore,Uttarakhand,India,970890,Premium,2025-07-11,2026-12-19T12:37:37.100053
+CUST00817,Robert,Sani,customer00817@example.com,8348268999,Hyderabad,Punjab,India,083868,Premium,2026-04-29,2026-12-19T12:37:37.100053
+CUST00818,Zinal,Dani,customer00818@example.com,8791505962,Chennai,Odisha,India,609320,VIP,2024-05-02,2026-12-19T12:37:37.100053
+CUST00819,Kevin,Sankar,customer00819@example.com,7898260418,Ahmedabad,Chhattisgarh,India,755851,VIP,2025-12-03,2026-12-19T12:37:37.100053
+CUST00820,Vidhi,Shan,customer00820@example.com,1274692118,Pune,Assam,India,264222,Regular,2026-07-12,2026-12-19T12:37:37.100053
+CUST00821,Vansha,Natt,customer00821@example.com,7045421854,Kolkata,Karnataka,India,820922,Regular,2025-07-11,2026-12-19T12:37:37.100053
+CUST00822,Watika,Acharya,customer00822@example.com,0163564072,Mumbai,West Bengal,India,282895,Premium,2025-02-25,2026-12-19T12:37:37.100053
+CUST00823,Abdul,Bhardwaj,customer00823@example.com,7882247312,Kochi,Nagaland,India,071058,Premium,2026-09-10,2026-12-19T12:37:37.100053
+CUST00824,Daniel,Chand,customer00824@example.com,9509271152,Jaipur,Telangana,India,370923,Regular,2024-02-25,2026-12-19T12:37:37.100053
+CUST00825,Bachittar,Shere,customer00825@example.com,6950074189,Kolkata,Tamil Nadu,India,329876,Premium,2026-06-27,2026-12-19T12:37:37.100053
+CUST00826,Tanay,Sachar,customer00826@example.com,2944716198,Pune,Uttar Pradesh,India,813104,Regular,2025-05-18,2026-12-19T12:37:37.100053
+CUST00827,Chakradev,Dube,customer00827@example.com,8963217435,Pune,Tripura,India,526806,Regular,2025-02-15,2026-12-19T12:37:37.100053
+CUST00828,Radhika,Barad,customer00828@example.com,7398344883,Bangalore,Karnataka,India,646280,VIP,2025-05-15,2026-12-19T12:37:37.100053
+CUST00829,Gaurika,Bera,customer00829@example.com,7406579551,Bangalore,Gujarat,India,090855,VIP,2024-06-02,2026-12-19T12:37:37.100053
+CUST00830,Brijesh,Tak,customer00830@example.com,0913111786,Jaipur,Chhattisgarh,India,476022,Regular,2026-08-29,2026-12-19T12:37:37.100053
+CUST00831,Arjun,Ravi,customer00831@example.com,3541201227,Pune,West Bengal,India,026015,Premium,2024-06-08,2026-12-19T12:37:37.100053
+CUST00832,Geetika,Kala,customer00832@example.com,5947950740,Chennai,Tamil Nadu,India,279805,Regular,2026-06-22,2026-12-19T12:37:37.100053
+CUST00833,Jasmit,Bala,customer00833@example.com,1006493403,Bangalore,Himachal Pradesh,India,203608,Regular,2026-07-26,2026-12-19T12:37:37.100053
+CUST00834,Bhavani,Bhatt,customer00834@example.com,8491359928,Delhi,Kerala,India,205610,Regular,2024-03-20,2026-12-19T12:37:37.100053
+CUST00835,Nikita,Sur,customer00835@example.com,0696801867,Chennai,Tripura,India,784233,VIP,2026-05-22,2026-12-19T12:37:37.100053
+CUST00836,Bhavya,Mohanty,customer00836@example.com,3006776255,Chennai,Rajasthan,India,017365,VIP,2025-01-18,2026-12-19T12:37:37.100053
+CUST00837,Kalpit,Raman,customer00837@example.com,4178429029,Bangalore,Jharkhand,India,110090,Regular,2026-09-13,2026-12-19T12:37:37.100053
+CUST00838,Oviya,Batra,customer00838@example.com,3088684302,Ahmedabad,Madhya Pradesh,India,329045,Premium,2025-11-27,2026-12-19T12:37:37.100053
+CUST00839,Gaurika,Seshadri,customer00839@example.com,9212996426,Kochi,Maharashtra,India,027558,VIP,2024-10-03,2026-12-19T12:37:37.100053
+CUST00840,Faras,Kumer,customer00840@example.com,7092071152,Ahmedabad,Goa,India,621921,VIP,2025-06-18,2026-12-19T12:37:37.100053
+CUST00841,Jeet,Vig,customer00841@example.com,0591611863,Kochi,Nagaland,India,959772,VIP,2024-05-13,2026-12-19T12:37:37.100053
+CUST00842,Lakshmi,Varughese,customer00842@example.com,0537893186,Kochi,Odisha,India,284540,Premium,2026-10-05,2026-12-19T12:37:37.100053
+CUST00843,Gopal,Varkey,customer00843@example.com,2720028394,Pune,Chhattisgarh,India,041447,Regular,2025-02-24,2026-12-19T12:37:37.110102
+CUST00844,Siddharth,Deep,customer00844@example.com,1659930202,Ahmedabad,Himachal Pradesh,India,322775,Regular,2024-07-03,2026-12-19T12:37:37.110102
+CUST00845,Harshil,Kohli,customer00845@example.com,3028165064,Ahmedabad,Sikkim,India,593777,Premium,2025-06-23,2026-12-19T12:37:37.110102
+CUST00846,Mitali,Char,customer00846@example.com,2102916174,Delhi,West Bengal,India,983104,Premium,2025-01-07,2026-12-19T12:37:37.110102
+CUST00847,Anya,Bhavsar,customer00847@example.com,6229131670,Kochi,Madhya Pradesh,India,667063,Regular,2025-08-22,2026-12-19T12:37:37.110102
+CUST00848,Michael,Chad,customer00848@example.com,5504944407,Pune,Sikkim,India,933965,VIP,2024-01-01,2026-12-19T12:37:37.110102
+CUST00849,Chasmum,Puri,customer00849@example.com,7322626114,Bangalore,Uttar Pradesh,India,258542,Premium,2024-05-24,2026-12-19T12:37:37.110102
+CUST00850,Yutika,Varghese,customer00850@example.com,8799196234,Ahmedabad,Sikkim,India,433853,Premium,2024-07-14,2026-12-19T12:37:37.110102
+CUST00851,Baghyawati,Sharma,customer00851@example.com,5058333430,Hyderabad,Tamil Nadu,India,876054,Regular,2025-07-15,2026-12-19T12:37:37.110102
+CUST00852,Unni,Ramakrishnan,customer00852@example.com,7576945353,Pune,Meghalaya,India,669861,Premium,2025-10-18,2026-12-19T12:37:37.110102
+CUST00853,Sathvik,Mand,customer00853@example.com,1254508095,Bangalore,Assam,India,269255,VIP,2026-05-31,2026-12-19T12:37:37.110102
+CUST00854,Lakshmi,Ranganathan,customer00854@example.com,7213074235,Bangalore,Goa,India,140489,VIP,2024-10-17,2026-12-19T12:37:37.110102
+CUST00855,Yug,Dugar,customer00855@example.com,1454307963,Kochi,Sikkim,India,081785,VIP,2024-09-03,2026-12-19T12:37:37.110102
+CUST00856,Lucky,Dara,customer00856@example.com,5871845235,Kolkata,Mizoram,India,447017,Premium,2024-10-15,2026-12-19T12:37:37.110102
+CUST00857,Nihal,Bakshi,customer00857@example.com,5237772966,Kochi,Gujarat,India,014005,VIP,2024-08-11,2026-12-19T12:37:37.110102
+CUST00858,Reva,Yadav,customer00858@example.com,0558000272,Hyderabad,Goa,India,731609,Premium,2025-03-30,2026-12-19T12:37:37.110102
+CUST00859,Utkarsh,Dasgupta,customer00859@example.com,6817203136,Kochi,Tamil Nadu,India,862092,VIP,2026-05-31,2026-12-19T12:37:37.110102
+CUST00860,Vedhika,Koshy,customer00860@example.com,2595332227,Mumbai,Mizoram,India,045735,Premium,2024-12-03,2026-12-19T12:37:37.110102
+CUST00861,Kai,Karan,customer00861@example.com,6185076108,Kochi,Goa,India,971823,Premium,2025-08-02,2026-12-19T12:37:37.110102
+CUST00862,Balvan,Chaudhary,customer00862@example.com,7126158388,Jaipur,Sikkim,India,484673,Regular,2025-05-05,2026-12-19T12:37:37.110102
+CUST00863,Saanvi,Lala,customer00863@example.com,2332228019,Hyderabad,Kerala,India,225606,Premium,2024-09-28,2026-12-19T12:37:37.110102
+CUST00864,Geetika,Kakar,customer00864@example.com,0637311804,Bangalore,Bihar,India,075384,Premium,2024-06-25,2026-12-19T12:37:37.110102
+CUST00865,Ekiya,Dixit,customer00865@example.com,1362608463,Bangalore,Madhya Pradesh,India,547055,VIP,2025-01-12,2026-12-19T12:37:37.110102
+CUST00866,Elijah,Ghosh,customer00866@example.com,5164119556,Chennai,Sikkim,India,969395,Regular,2025-11-18,2026-12-19T12:37:37.110102
+CUST00867,Watika,Parmar,customer00867@example.com,0702042620,Mumbai,Bihar,India,124139,VIP,2024-12-31,2026-12-19T12:37:37.110102
+CUST00868,Qushi,Raval,customer00868@example.com,8976098731,Ahmedabad,Meghalaya,India,192276,Premium,2026-11-01,2026-12-19T12:37:37.110102
+CUST00869,Ayaan,Sharma,customer00869@example.com,9889786533,Jaipur,Bihar,India,654308,VIP,2026-10-28,2026-12-19T12:37:37.110102
+CUST00870,Gaurika,Gopal,customer00870@example.com,1202191505,Kochi,Jharkhand,India,470002,Regular,2025-10-02,2026-12-19T12:37:37.110102
+CUST00871,Ucchal,Randhawa,customer00871@example.com,4867649797,Pune,Uttarakhand,India,656045,Premium,2024-02-08,2026-12-19T12:37:37.110102
+CUST00872,Arin,Ray,customer00872@example.com,5537309649,Delhi,Manipur,India,119529,Premium,2025-07-31,2026-12-19T12:37:37.110102
+CUST00873,Udant,Nagi,customer00873@example.com,0597025512,Kolkata,Maharashtra,India,643159,Premium,2025-03-13,2026-12-19T12:37:37.110102
+CUST00874,Gautami,Ramaswamy,customer00874@example.com,4663454434,Kochi,Punjab,India,699939,Regular,2024-12-29,2026-12-19T12:37:37.110102
+CUST00875,Aarna,Majumdar,customer00875@example.com,4394640882,Pune,Odisha,India,862973,Regular,2026-05-31,2026-12-19T12:37:37.110102
+CUST00876,Anamika,Chaudhry,customer00876@example.com,2109720217,Pune,Jharkhand,India,346557,Regular,2026-06-15,2026-12-19T12:37:37.110102
+CUST00877,Kevin,Dass,customer00877@example.com,3004496461,Jaipur,Odisha,India,025121,VIP,2024-10-30,2026-12-19T12:37:37.110102
+CUST00878,Triya,Nath,customer00878@example.com,5896359570,Kolkata,Odisha,India,145843,Premium,2025-01-24,2026-12-19T12:37:37.110102
+CUST00879,Falak,Ranganathan,customer00879@example.com,3113885034,Delhi,Goa,India,033474,VIP,2024-09-28,2026-12-19T12:37:37.110102
+CUST00880,Alka,Ray,customer00880@example.com,1043796868,Kochi,Uttar Pradesh,India,294690,Regular,2024-08-12,2026-12-19T12:37:37.110102
+CUST00881,Gaurav,Sur,customer00881@example.com,4174304350,Pune,Uttar Pradesh,India,022894,Regular,2025-10-04,2026-12-19T12:37:37.110102
+CUST00882,Mahika,Nigam,customer00882@example.com,7523328293,Kochi,Chhattisgarh,India,691330,VIP,2024-12-09,2026-12-19T12:37:37.110102
+CUST00883,Anthony,Kanda,customer00883@example.com,4677116750,Chennai,Tripura,India,995530,Premium,2024-09-13,2026-12-19T12:37:37.110102
+CUST00884,Arunima,Prabhakar,customer00884@example.com,0123984723,Delhi,Tamil Nadu,India,028471,VIP,2026-06-09,2026-12-19T12:37:37.110102
+CUST00885,Amol,Chand,customer00885@example.com,2224050764,Kolkata,Uttarakhand,India,754619,Regular,2026-07-09,2026-12-19T12:37:37.110102
+CUST00886,Qadim,Lalla,customer00886@example.com,6583872725,Kochi,Chhattisgarh,India,909566,VIP,2026-03-27,2026-12-19T12:37:37.110102
+CUST00887,Baghyawati,Kumar,customer00887@example.com,3733791212,Bangalore,Bihar,India,803586,Premium,2026-07-30,2026-12-19T12:37:37.110102
+CUST00888,Chandresh,Borah,customer00888@example.com,0740392519,Jaipur,Tamil Nadu,India,295171,Premium,2024-09-12,2026-12-19T12:37:37.110102
+CUST00889,Parth,Dhar,customer00889@example.com,6433872205,Pune,Bihar,India,265496,Regular,2024-10-12,2026-12-19T12:37:37.110102
+CUST00890,Robert,Agarwal,customer00890@example.com,3444704887,Jaipur,Karnataka,India,470205,Regular,2026-07-29,2026-12-19T12:37:37.110102
+CUST00891,Krishna,Tripathi,customer00891@example.com,1953774926,Kolkata,Punjab,India,634277,VIP,2025-12-24,2026-12-19T12:37:37.110102
+CUST00892,Eiravati,Garde,customer00892@example.com,5920616581,Pune,Andhra Pradesh,India,922941,Regular,2024-04-07,2026-12-19T12:37:37.110102
+CUST00893,Ekantika,Roy,customer00893@example.com,0295596363,Pune,Goa,India,206615,Premium,2026-10-14,2026-12-19T12:37:37.110102
+CUST00894,Aashi,Varkey,customer00894@example.com,8513313800,Chennai,West Bengal,India,211221,Regular,2024-09-12,2026-12-19T12:37:37.110102
+CUST00895,Faraj,Pradhan,customer00895@example.com,8158268687,Pune,Bihar,India,854880,Premium,2025-08-15,2026-12-19T12:37:37.110102
+CUST00896,Dayamai,Mody,customer00896@example.com,0062987787,Mumbai,Karnataka,India,646419,Regular,2025-10-25,2026-12-19T12:37:37.110102
+CUST00897,Kai,Kalla,customer00897@example.com,2192622132,Chennai,Arunachal Pradesh,India,294831,Regular,2025-02-28,2026-12-19T12:37:37.110102
+CUST00898,Vedika,Vaidya,customer00898@example.com,1797269999,Bangalore,Bihar,India,831800,Premium,2024-11-23,2026-12-19T12:37:37.110102
+CUST00899,Rachana,Sami,customer00899@example.com,0200053285,Bangalore,Gujarat,India,050524,VIP,2025-01-01,2026-12-19T12:37:37.110102
+CUST00900,Wahab,Agarwal,customer00900@example.com,8269299007,Jaipur,Goa,India,633283,VIP,2026-02-05,2026-12-19T12:37:37.110102
+CUST00901,Lekha,Jani,customer00901@example.com,7618518626,Jaipur,Maharashtra,India,101328,Regular,2024-08-18,2026-12-19T12:37:37.110102
+CUST00902,Sai,Kara,customer00902@example.com,1883527918,Pune,Madhya Pradesh,India,761065,VIP,2026-06-10,2026-12-19T12:37:37.110102
+CUST00903,Oliver,Ahuja,customer00903@example.com,4319279761,Chennai,Kerala,India,983845,VIP,2026-10-10,2026-12-19T12:37:37.110102
+CUST00904,Widisha,Gokhale,customer00904@example.com,2665686295,Kolkata,Karnataka,India,349899,Regular,2024-08-27,2026-12-19T12:37:37.110102
+CUST00905,Hemal,Nanda,customer00905@example.com,9460742990,Chennai,Chhattisgarh,India,694179,Regular,2026-08-06,2026-12-19T12:37:37.110102
+CUST00906,Meghana,Sundaram,customer00906@example.com,8089747485,Kochi,Madhya Pradesh,India,183984,Regular,2024-06-10,2026-12-19T12:37:37.110102
+CUST00907,Nirja,Shere,customer00907@example.com,4785369881,Ahmedabad,Nagaland,India,445092,Regular,2026-10-13,2026-12-19T12:37:37.110102
+CUST00908,Yutika,Ramesh,customer00908@example.com,5210262706,Kolkata,Punjab,India,082484,Premium,2025-06-28,2026-12-19T12:37:37.110102
+CUST00909,Zinal,Chawla,customer00909@example.com,0889830574,Mumbai,Punjab,India,418563,Premium,2024-01-10,2026-12-19T12:37:37.110102
+CUST00910,Manthan,Sekhon,customer00910@example.com,0003056619,Kochi,Andhra Pradesh,India,641849,Premium,2024-10-11,2026-12-19T12:37:37.110102
+CUST00911,Raksha,Menon,customer00911@example.com,7908701872,Ahmedabad,Bihar,India,651034,Regular,2025-03-22,2026-12-19T12:37:37.110102
+CUST00912,Chavvi,Krishnan,customer00912@example.com,9906745686,Jaipur,Arunachal Pradesh,India,221559,Regular,2026-07-03,2026-12-19T12:37:37.110102
+CUST00913,Rajata,Sridhar,customer00913@example.com,5622219053,Delhi,Uttar Pradesh,India,474764,Premium,2026-04-07,2026-12-19T12:37:37.110102
+CUST00914,Bhavya,Nanda,customer00914@example.com,9396521383,Mumbai,Uttarakhand,India,245531,Premium,2024-09-02,2026-12-19T12:37:37.110102
+CUST00915,Daksh,Aggarwal,customer00915@example.com,6221173277,Kochi,Nagaland,India,958558,Premium,2025-05-06,2026-12-19T12:37:37.110102
+CUST00916,Onveer,Golla,customer00916@example.com,2525161857,Ahmedabad,Manipur,India,050805,Premium,2025-04-11,2026-12-19T12:37:37.110102
+CUST00917,George,Kuruvilla,customer00917@example.com,7447353524,Kolkata,Bihar,India,159497,VIP,2024-10-23,2026-12-19T12:37:37.110102
+CUST00918,Abha,Mann,customer00918@example.com,0537880331,Jaipur,Assam,India,338926,Premium,2024-02-15,2026-12-19T12:37:37.110102
+CUST00919,Yochana,Som,customer00919@example.com,8152787304,Chennai,Karnataka,India,521746,Regular,2025-05-09,2026-12-19T12:37:37.110102
+CUST00920,Simon,Narang,customer00920@example.com,7801891567,Kochi,West Bengal,India,717762,Regular,2026-06-26,2026-12-19T12:37:37.110102
+CUST00921,Mitali,Bhattacharyya,customer00921@example.com,3362999466,Delhi,Punjab,India,010898,Regular,2025-05-30,2026-12-19T12:37:37.110102
+CUST00922,Varsha,Kari,customer00922@example.com,8352118968,Ahmedabad,Rajasthan,India,648849,Premium,2026-10-24,2026-12-19T12:37:37.110102
+CUST00923,Tanvi,Prabhakar,customer00923@example.com,2857595828,Jaipur,Goa,India,179789,Regular,2026-10-09,2026-12-19T12:37:37.110102
+CUST00924,Ethan,Devan,customer00924@example.com,8839717059,Jaipur,Karnataka,India,436728,Regular,2025-08-17,2026-12-19T12:37:37.110102
+CUST00925,Henry,Butala,customer00925@example.com,3038856811,Delhi,Meghalaya,India,459009,Regular,2026-10-04,2026-12-19T12:37:37.110102
+CUST00926,Ojas,Cheema,customer00926@example.com,7905528669,Chennai,Assam,India,880705,Premium,2024-10-17,2026-12-19T12:37:37.110102
+CUST00927,Jonathan,Rana,customer00927@example.com,1193910382,Ahmedabad,Chhattisgarh,India,513609,VIP,2024-03-19,2026-12-19T12:37:37.110102
+CUST00928,Falak,Warrior,customer00928@example.com,8104502437,Chennai,Karnataka,India,366271,Premium,2024-11-20,2026-12-19T12:37:37.110102
+CUST00929,Ikshita,Upadhyay,customer00929@example.com,9335390058,Bangalore,Kerala,India,731566,Regular,2024-12-24,2026-12-19T12:37:37.110102
+CUST00930,Vinaya,Grewal,customer00930@example.com,5116436902,Ahmedabad,Meghalaya,India,702896,Premium,2026-09-23,2026-12-19T12:37:37.110102
+CUST00931,Kritika,Rout,customer00931@example.com,5342816441,Hyderabad,Bihar,India,535846,Premium,2025-02-03,2026-12-19T12:37:37.110102
+CUST00932,Brijesh,Prakash,customer00932@example.com,0388027304,Hyderabad,Gujarat,India,281444,Premium,2025-11-22,2026-12-19T12:37:37.110102
+CUST00933,Jack,Wadhwa,customer00933@example.com,9530969067,Jaipur,Rajasthan,India,922884,Premium,2026-07-29,2026-12-19T12:37:37.110102
+CUST00934,Yashodhara,Sha,customer00934@example.com,5513587271,Mumbai,Andhra Pradesh,India,881164,Premium,2024-02-11,2026-12-19T12:37:37.110102
+CUST00935,Samaksh,Mody,customer00935@example.com,9881873877,Bangalore,Telangana,India,364770,Premium,2025-01-12,2026-12-19T12:37:37.110102
+CUST00936,Girindra,Kaul,customer00936@example.com,9091538602,Mumbai,Chhattisgarh,India,420412,Regular,2024-12-14,2026-12-19T12:37:37.110102
+CUST00937,Frederick,Banerjee,customer00937@example.com,7720441007,Pune,Odisha,India,245381,Regular,2024-03-20,2026-12-19T12:37:37.110102
+CUST00938,Vasudha,More,customer00938@example.com,2248709872,Pune,Maharashtra,India,225174,Regular,2024-07-29,2026-12-19T12:37:37.110102
+CUST00939,Qasim,Mann,customer00939@example.com,4326118900,Chennai,Mizoram,India,163070,Regular,2024-08-06,2026-12-19T12:37:37.110102
+CUST00940,Mohini,Sen,customer00940@example.com,0200953662,Delhi,Gujarat,India,890057,Premium,2025-12-27,2026-12-19T12:37:37.110102
+CUST00941,Dhriti,Balan,customer00941@example.com,1732590073,Chennai,Gujarat,India,722113,VIP,2026-04-06,2026-12-19T12:37:37.110102
+CUST00942,Lajita,Barman,customer00942@example.com,1672210454,Ahmedabad,Bihar,India,817074,Premium,2025-04-07,2026-12-19T12:37:37.110102
+CUST00943,Yash,Ray,customer00943@example.com,2344225216,Kochi,Goa,India,941209,Regular,2025-02-12,2026-12-19T12:37:37.110102
+CUST00944,Dalaja,Sehgal,customer00944@example.com,2690326551,Bangalore,Maharashtra,India,794802,Regular,2025-02-10,2026-12-19T12:37:37.110102
+CUST00945,Hemani,Parmer,customer00945@example.com,1602119158,Delhi,Uttar Pradesh,India,864986,Regular,2025-01-18,2026-12-19T12:37:37.110102
+CUST00946,Varenya,Sangha,customer00946@example.com,2376008844,Chennai,Mizoram,India,781919,VIP,2024-02-07,2026-12-19T12:37:37.110102
+CUST00947,Vritti,Manne,customer00947@example.com,1640069836,Kochi,Uttar Pradesh,India,348486,VIP,2025-02-11,2026-12-19T12:37:37.110102
+CUST00948,Saumya,Baral,customer00948@example.com,1398654622,Kolkata,Goa,India,720550,Regular,2024-11-06,2026-12-19T12:37:37.110102
+CUST00949,Tejas,Agate,customer00949@example.com,0088634673,Delhi,Andhra Pradesh,India,889911,Regular,2025-01-13,2026-12-19T12:37:37.110102
+CUST00950,Jagat,Ravi,customer00950@example.com,0916923273,Delhi,Tripura,India,906085,Regular,2025-03-29,2026-12-19T12:37:37.110102
+CUST00951,Fitan,Sandal,customer00951@example.com,4630009984,Hyderabad,Bihar,India,371181,Regular,2025-04-26,2026-12-19T12:37:37.110102
+CUST00952,George,Pingle,customer00952@example.com,5829420340,Kolkata,Karnataka,India,466075,VIP,2025-07-23,2026-12-19T12:37:37.110102
+CUST00953,Zashil,Mander,customer00953@example.com,6672010824,Kochi,Assam,India,238794,Premium,2023-12-20,2026-12-19T12:37:37.110102
+CUST00954,Manthan,Raman,customer00954@example.com,0858174527,Bangalore,Maharashtra,India,235700,Regular,2025-03-20,2026-12-19T12:37:37.110102
+CUST00955,Gagan,Dutta,customer00955@example.com,8285181612,Ahmedabad,Andhra Pradesh,India,610079,VIP,2024-09-12,2026-12-19T12:37:37.110102
+CUST00956,Theodore,Bhakta,customer00956@example.com,6600128382,Jaipur,Assam,India,329615,Regular,2024-05-06,2026-12-19T12:37:37.110102
+CUST00957,Jeremiah,Balan,customer00957@example.com,8507665344,Jaipur,Rajasthan,India,276346,VIP,2024-01-27,2026-12-19T12:37:37.110102
+CUST00958,Hredhaan,Chakrabarti,customer00958@example.com,3057347243,Mumbai,Assam,India,682251,VIP,2026-11-08,2026-12-19T12:37:37.110102
+CUST00959,Jonathan,Shanker,customer00959@example.com,6708666562,Chennai,Punjab,India,687849,Premium,2025-03-18,2026-12-19T12:37:37.110102
+CUST00960,Urvashi,Sibal,customer00960@example.com,2903500618,Kolkata,Meghalaya,India,223543,Regular,2025-04-09,2026-12-19T12:37:37.110102
+CUST00961,Chatresh,Mohanty,customer00961@example.com,6821215649,Kochi,Himachal Pradesh,India,064411,Premium,2024-05-24,2026-12-19T12:37:37.110102
+CUST00962,Waida,Hayre,customer00962@example.com,8273063435,Mumbai,West Bengal,India,188496,VIP,2026-03-31,2026-12-19T12:37:37.110102
+CUST00963,Arin,Ravel,customer00963@example.com,4051102125,Kolkata,Assam,India,301604,Regular,2026-07-25,2026-12-19T12:37:37.110102
+CUST00964,Panini,Agrawal,customer00964@example.com,7218600320,Bangalore,Manipur,India,114003,VIP,2025-03-25,2026-12-19T12:37:37.110102
+CUST00965,Vaishnavi,Dada,customer00965@example.com,1719786016,Pune,Tripura,India,841947,Regular,2026-03-11,2026-12-19T12:37:37.110102
+CUST00966,Falguni,Patla,customer00966@example.com,1137535821,Jaipur,Nagaland,India,807279,VIP,2024-03-15,2026-12-19T12:37:37.110102
+CUST00967,Utkarsh,Sidhu,customer00967@example.com,6160881972,Jaipur,Tripura,India,477183,VIP,2026-01-10,2026-12-19T12:37:37.110102
+CUST00968,Hamsini,Karan,customer00968@example.com,7681024808,Jaipur,West Bengal,India,024432,Regular,2024-11-14,2026-12-19T12:37:37.110102
+CUST00969,Megha,Grewal,customer00969@example.com,1690696857,Kolkata,Andhra Pradesh,India,751691,Premium,2025-01-04,2026-12-19T12:37:37.110102
+CUST00970,Janya,Dhar,customer00970@example.com,5016426107,Hyderabad,Kerala,India,842431,VIP,2026-08-08,2026-12-19T12:37:37.110102
+CUST00971,Tristan,Devan,customer00971@example.com,8481300416,Kolkata,Karnataka,India,021516,Premium,2025-12-27,2026-12-19T12:37:37.110102
+CUST00972,Janya,Rama,customer00972@example.com,6339534811,Delhi,Uttarakhand,India,476427,VIP,2026-02-11,2026-12-19T12:37:37.110102
+CUST00973,Panini,Das,customer00973@example.com,7385512817,Hyderabad,Chhattisgarh,India,959781,Premium,2025-06-01,2026-12-19T12:37:37.110102
+CUST00974,Janaki,Lad,customer00974@example.com,6097236024,Bangalore,Tripura,India,677205,Premium,2024-03-28,2026-12-19T12:37:37.110102
+CUST00975,Riya,Chaudry,customer00975@example.com,7308715647,Mumbai,Sikkim,India,317543,VIP,2026-03-21,2026-12-19T12:37:37.110102
+CUST00976,Amol,Grewal,customer00976@example.com,4148572602,Bangalore,Himachal Pradesh,India,862728,VIP,2026-02-27,2026-12-19T12:37:37.110102
+CUST00977,Charita,Bath,customer00977@example.com,6642076327,Pune,Gujarat,India,762592,Regular,2024-11-21,2026-12-19T12:37:37.110102
+CUST00978,Raagini,Thaman,customer00978@example.com,9060488693,Hyderabad,Tripura,India,340508,Premium,2026-07-14,2026-12-19T12:37:37.110102
+CUST00979,Maanav,Som,customer00979@example.com,9615976405,Jaipur,Manipur,India,789775,Premium,2025-06-05,2026-12-19T12:37:37.110102
+CUST00980,Aachal,Dutt,customer00980@example.com,1903842273,Chennai,Telangana,India,202227,VIP,2024-05-27,2026-12-19T12:37:37.110102
+CUST00981,Hitesh,Borde,customer00981@example.com,5769171620,Ahmedabad,Nagaland,India,144869,VIP,2026-04-26,2026-12-19T12:37:37.110102
+CUST00982,Viraj,Bali,customer00982@example.com,2169039220,Ahmedabad,Uttar Pradesh,India,142647,VIP,2024-04-17,2026-12-19T12:37:37.110102
+CUST00983,Darsh,Sami,customer00983@example.com,1770316370,Chennai,Jharkhand,India,326724,Regular,2025-02-25,2026-12-19T12:37:37.110102
+CUST00984,Krisha,Kapur,customer00984@example.com,7294763808,Bangalore,Telangana,India,540259,VIP,2026-07-27,2026-12-19T12:37:37.110102
+CUST00985,Ekta,Chopra,customer00985@example.com,9327272812,Ahmedabad,Haryana,India,049602,Regular,2025-10-17,2026-12-19T12:37:37.110102
+CUST00986,Oni,Sethi,customer00986@example.com,5272845397,Delhi,Kerala,India,708864,Regular,2023-12-23,2026-12-19T12:37:37.110102
+CUST00987,Omya,Tandon,customer00987@example.com,6020801929,Hyderabad,Tripura,India,543904,Regular,2025-01-24,2026-12-19T12:37:37.110102
+CUST00988,Bakhshi,Kar,customer00988@example.com,2533320235,Hyderabad,Uttar Pradesh,India,550193,Premium,2025-05-26,2026-12-19T12:37:37.110102
+CUST00989,Bhanumati,Narasimhan,customer00989@example.com,3698884393,Delhi,Jharkhand,India,629620,VIP,2026-04-01,2026-12-19T12:37:37.110102
+CUST00990,Avi,Palan,customer00990@example.com,1244129075,Kolkata,West Bengal,India,012376,VIP,2024-10-21,2026-12-19T12:37:37.110102
+CUST00991,Faqid,Srivastava,customer00991@example.com,4954210629,Ahmedabad,Gujarat,India,591922,Premium,2025-08-24,2026-12-19T12:37:37.110102
+CUST00992,Sanya,Borra,customer00992@example.com,1753626475,Hyderabad,Himachal Pradesh,India,120961,VIP,2025-11-14,2026-12-19T12:37:37.110102
+CUST00993,Veer,Bala,customer00993@example.com,9928452403,Mumbai,Kerala,India,550514,Premium,2024-11-09,2026-12-19T12:37:37.110102
+CUST00994,Liam,Chaudhry,customer00994@example.com,4308779724,Pune,Kerala,India,221883,Regular,2025-01-17,2026-12-19T12:37:37.110102
+CUST00995,Ekanta,Zacharia,customer00995@example.com,9204877067,Pune,Gujarat,India,299865,Premium,2024-05-15,2026-12-19T12:37:37.110102
+CUST00996,Ishita,Bhandari,customer00996@example.com,5784640858,Bangalore,Gujarat,India,567262,Premium,2024-01-15,2026-12-19T12:37:37.110102
+CUST00997,Yashoda,Lata,customer00997@example.com,7292543551,Kolkata,Nagaland,India,225018,Premium,2024-09-28,2026-12-19T12:37:37.110102
+CUST00998,Ira,Ravi,customer00998@example.com,4728639420,Ahmedabad,Haryana,India,149929,Premium,2024-01-05,2026-12-19T12:37:37.110102
+CUST00999,Agastya,Sahni,customer00999@example.com,2702660450,Pune,Gujarat,India,174003,Regular,2026-07-30,2026-12-19T12:37:37.110102
+CUST01000,Falan,Bedi,customer01000@example.com,9335389222,Ahmedabad,Assam,India,600608,VIP,2024-07-29,2026-12-19T12:37:37.110102

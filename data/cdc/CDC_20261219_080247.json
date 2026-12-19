@@ -1,0 +1,232 @@
+[
+    {
+        "event_id": "d486ab5d-3616-4898-9f28-0369a676ab80",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "customers",
+        "operation": "INSERT",
+        "record_id": "CUST_CDC_001",
+        "before": null,
+        "after": {
+            "customer_id": "CUST_CDC_001",
+            "first_name": "CDC",
+            "last_name": "NewCustomer",
+            "email": "cdc.newcustomer@example.com",
+            "phone": "9000000001",
+            "city": "Hyderabad",
+            "state": "Telangana",
+            "country": "INDIA",
+            "postal_code": "500001",
+            "customer_segment": "PREMIUM",
+            "registration_date": "2026-12-19",
+            "created_at": "2026-12-19T08:02:47.760267+00:00"
+        },
+        "event_timestamp": "2026-12-19T08:02:47.760267+00:00"
+    },
+    {
+        "event_id": "0562aad3-f207-4e60-bc34-c12155109f6a",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "customers",
+        "operation": "UPDATE",
+        "record_id": "CUST00001",
+        "before": {
+            "customer_id": "CUST00001",
+            "first_name": "Isaac",
+            "last_name": "Bakshi",
+            "email": "customer00001@example.com",
+            "phone": "3321819600",
+            "city": "Bangalore",
+            "state": "Mizoram",
+            "country": "India",
+            "postal_code": "838637",
+            "customer_segment": "Regular",
+            "registration_date": "2026-06-21",
+            "created_at": "2026-12-19T12:37:37.046703"
+        },
+        "after": {
+            "customer_id": "CUST00001",
+            "first_name": "Isaac",
+            "last_name": "Bakshi",
+            "email": "customer00001@example.com",
+            "phone": "3321819600",
+            "city": "Hyderabad",
+            "state": "Mizoram",
+            "country": "India",
+            "postal_code": "838637",
+            "customer_segment": "PREMIUM",
+            "registration_date": "2026-06-21",
+            "created_at": "2026-12-19T12:37:37.046703"
+        },
+        "event_timestamp": "2026-12-19T08:02:47.760267+00:00"
+    },
+    {
+        "event_id": "e3912914-3a82-40f4-87a2-538a9942a331",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "customers",
+        "operation": "DELETE",
+        "record_id": "CUST00002",
+        "before": {
+            "customer_id": "CUST00002",
+            "first_name": "Arunima",
+            "last_name": "Ahuja",
+            "email": "customer00002@example.com",
+            "phone": "6542351161",
+            "city": "Delhi",
+            "state": "Himachal Pradesh",
+            "country": "India",
+            "postal_code": "781618",
+            "customer_segment": "Regular",
+            "registration_date": "2025-03-18",
+            "created_at": "2026-12-19T12:37:37.046703"
+        },
+        "after": null,
+        "event_timestamp": "2026-12-19T08:02:47.760267+00:00"
+    },
+    {
+        "event_id": "8bc006df-509e-4052-9db2-385a69bd8a35",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "orders",
+        "operation": "INSERT",
+        "record_id": "ORD_CDC_001",
+        "before": null,
+        "after": {
+            "order_id": "ORD_CDC_001",
+            "customer_id": "CUST00001",
+            "order_date": "2026-12-19",
+            "order_status": "PENDING",
+            "subtotal": "2500.00",
+            "shipping_fee": "100",
+            "tax_amount": "468.00",
+            "total_amount": "3068.00",
+            "currency": "INR",
+            "updated_at": "2026-12-19T08:02:47.788142+00:00"
+        },
+        "event_timestamp": "2026-12-19T08:02:47.788142+00:00"
+    },
+    {
+        "event_id": "b47b96eb-bf2b-42a0-a1c6-b3d4f2b36f98",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "orders",
+        "operation": "UPDATE",
+        "record_id": "ORD000001",
+        "before": {
+            "order_id": "ORD000001",
+            "customer_id": "CUST00998",
+            "order_date": "2025-06-09T17:20:00",
+            "order_status": "DELIVERED",
+            "subtotal": "133152.86",
+            "shipping_fee": "0",
+            "tax_amount": "6657.64",
+            "total_amount": "139810.5",
+            "currency": "INR",
+            "updated_at": "2025-06-09T17:20:00"
+        },
+        "after": {
+            "order_id": "ORD000001",
+            "customer_id": "CUST00998",
+            "order_date": "2025-06-09T17:20:00",
+            "order_status": "SHIPPED",
+            "subtotal": "133152.86",
+            "shipping_fee": "0",
+            "tax_amount": "6657.64",
+            "total_amount": "139810.5",
+            "currency": "INR",
+            "updated_at": "2026-12-19T08:02:47.790147+00:00"
+        },
+        "event_timestamp": "2026-12-19T08:02:47.790147+00:00"
+    },
+    {
+        "event_id": "6f5107a1-e808-4357-b099-382e4ae973d0",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "orders",
+        "operation": "DELETE",
+        "record_id": "ORD000002",
+        "before": {
+            "order_id": "ORD000002",
+            "customer_id": "CUST00977",
+            "order_date": "2025-09-02T01:15:00",
+            "order_status": "PENDING",
+            "subtotal": "209916.08",
+            "shipping_fee": "0",
+            "tax_amount": "10495.8",
+            "total_amount": "220411.88",
+            "currency": "INR",
+            "updated_at": "2025-09-02T01:15:00"
+        },
+        "after": null,
+        "event_timestamp": "2026-12-19T08:02:47.790147+00:00"
+    },
+    {
+        "event_id": "dbccc828-6474-43f3-b97e-90cae8bd1665",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "products",
+        "operation": "INSERT",
+        "record_id": "PROD_CDC_001",
+        "before": null,
+        "after": {
+            "product_id": "PROD_CDC_001",
+            "product_name": "CDC Demo Product",
+            "category": "ELECTRONICS",
+            "product_type": "ACCESSORY",
+            "brand": "CDC BRAND",
+            "unit_price": "1999.00",
+            "cost_price": "1200.00",
+            "stock_quantity": "100",
+            "is_active": "True",
+            "created_at": "2026-12-19T08:02:47.791894+00:00"
+        },
+        "event_timestamp": "2026-12-19T08:02:47.791894+00:00"
+    },
+    {
+        "event_id": "f5356589-4577-4f38-84c3-f6f734ec3041",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "products",
+        "operation": "UPDATE",
+        "record_id": "PROD0001",
+        "before": {
+            "product_id": "PROD0001",
+            "product_name": "Makeup Model 1",
+            "category": "Beauty",
+            "product_type": "Makeup",
+            "brand": "Prime",
+            "unit_price": "69338.35",
+            "cost_price": "41142.07",
+            "stock_quantity": "42",
+            "is_active": "False",
+            "created_at": "2026-12-19T12:37:37.110102"
+        },
+        "after": {
+            "product_id": "PROD0001",
+            "product_name": "Makeup Model 1",
+            "category": "Beauty",
+            "product_type": "Makeup",
+            "brand": "Prime",
+            "unit_price": "2499.00",
+            "cost_price": "41142.07",
+            "stock_quantity": "75",
+            "is_active": "False",
+            "created_at": "2026-12-19T12:37:37.110102"
+        },
+        "event_timestamp": "2026-12-19T08:02:47.791894+00:00"
+    },
+    {
+        "event_id": "13c73b6b-dac9-40d4-ae09-c2787fc69753",
+        "batch_id": "CDC_20261219_080247",
+        "dataset": "products",
+        "operation": "DELETE",
+        "record_id": "PROD0002",
+        "before": {
+            "product_id": "PROD0002",
+            "product_name": "Tablet Model 2",
+            "category": "Electronics",
+            "product_type": "Tablet",
+            "brand": "TechPro",
+            "unit_price": "45263.11",
+            "cost_price": "31273.01",
+            "stock_quantity": "164",
+            "is_active": "True",
+            "created_at": "2026-12-19T12:37:37.110102"
+        },
+        "after": null,
+        "event_timestamp": "2026-12-19T08:02:47.791894+00:00"
+    }
+]

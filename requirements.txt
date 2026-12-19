@@ -1,0 +1,14 @@
+pandas==2.3.3
+numpy
+pyarrow
+pyspark==3.5.5
+duckdb
+pyiceberg[pyarrow]
+fastmcp
+python-dotenv
+faker
+pydantic
+pytest
+pytest-cov
+ruff
+boto3

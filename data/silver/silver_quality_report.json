@@ -1,0 +1,49 @@
+{
+    "pipeline": "Retail Silver Transformation",
+    "processed_at": "2026-12-19T07:57:15.938518+00:00",
+    "total_bronze_records": 41200,
+    "total_silver_records": 41200,
+    "total_rejected_records": 0,
+    "datasets": [
+        {
+            "dataset": "customers",
+            "bronze_records": 1000,
+            "silver_records": 1000,
+            "rejected_records": 0,
+            "duplicates_removed": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "dataset": "products",
+            "bronze_records": 200,
+            "silver_records": 200,
+            "rejected_records": 0,
+            "duplicates_removed": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "dataset": "orders",
+            "bronze_records": 10000,
+            "silver_records": 10000,
+            "rejected_records": 0,
+            "duplicates_removed": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "dataset": "order_items",
+            "bronze_records": 20000,
+            "silver_records": 20000,
+            "rejected_records": 0,
+            "duplicates_removed": 0,
+            "status": "SUCCESS"
+        },
+        {
+            "dataset": "payments",
+            "bronze_records": 10000,
+            "silver_records": 10000,
+            "rejected_records": 0,
+            "duplicates_removed": 0,
+            "status": "SUCCESS"
+        }
+    ]
+}

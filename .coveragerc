@@ -1,0 +1,4 @@
+[run]
+omit =
+    app/streamlit_app_backup.py
+    mcp_server/test_client.py

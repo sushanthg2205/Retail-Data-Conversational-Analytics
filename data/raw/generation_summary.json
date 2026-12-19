@@ -1,0 +1,27 @@
+{
+    "project": "Retail Data Conversational Analytics",
+    "generated_at": "2026-12-19T12:37:37.762146",
+    "random_seed": 42,
+    "datasets": {
+        "customers": {
+            "record_count": 1000,
+            "column_count": 12
+        },
+        "products": {
+            "record_count": 200,
+            "column_count": 10
+        },
+        "orders": {
+            "record_count": 10000,
+            "column_count": 10
+        },
+        "order_items": {
+            "record_count": 20000,
+            "column_count": 8
+        },
+        "payments": {
+            "record_count": 10000,
+            "column_count": 9
+        }
+    }
+}

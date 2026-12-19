@@ -1,0 +1,6 @@
+dataset,source_records,bronze_records,status,file
+customers,1000,1000,SUCCESS,C:\Users\sr554\Desktop\Retail-Data-Conversational-Analytics\data\bronze\customers.parquet
+products,200,200,SUCCESS,C:\Users\sr554\Desktop\Retail-Data-Conversational-Analytics\data\bronze\products.parquet
+orders,10000,10000,SUCCESS,C:\Users\sr554\Desktop\Retail-Data-Conversational-Analytics\data\bronze\orders.parquet
+order_items,20000,20000,SUCCESS,C:\Users\sr554\Desktop\Retail-Data-Conversational-Analytics\data\bronze\order_items.parquet
+payments,10000,10000,SUCCESS,C:\Users\sr554\Desktop\Retail-Data-Conversational-Analytics\data\bronze\payments.parquet

@@ -1,0 +1,2 @@
+total_orders,unique_customers,total_revenue,average_order_value,minimum_order_value,maximum_order_value
+10000,1000,1767236417.52,176723.64,2009.42,593878.74

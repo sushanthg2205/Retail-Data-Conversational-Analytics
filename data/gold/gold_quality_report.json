@@ -1,0 +1,38 @@
+{
+    "pipeline": "Retail Gold Analytics Transformation",
+    "processed_at": "2026-12-19T08:00:16.077251+00:00",
+    "tables": [
+        {
+            "table": "gold_sales_summary",
+            "records": 1,
+            "file_size_bytes": 5079,
+            "status": "SUCCESS"
+        },
+        {
+            "table": "gold_product_performance",
+            "records": 200,
+            "file_size_bytes": 24742,
+            "status": "SUCCESS"
+        },
+        {
+            "table": "gold_customer_analytics",
+            "records": 1000,
+            "file_size_bytes": 85300,
+            "status": "SUCCESS"
+        },
+        {
+            "table": "gold_daily_sales",
+            "records": 717,
+            "file_size_bytes": 19258,
+            "status": "SUCCESS"
+        },
+        {
+            "table": "gold_payment_analytics",
+            "records": 20,
+            "file_size_bytes": 4287,
+            "status": "SUCCESS"
+        }
+    ],
+    "total_tables": 5,
+    "successful_tables": 5
+}
